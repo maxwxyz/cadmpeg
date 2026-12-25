@@ -16,7 +16,7 @@ A comparison of the two published EXPRESS schemas gives these additions that cha
 **Required result.**
 
 1. An `Ap242Edition4` schema variant and a `step:ap242-e4` row, first as a read row.
-2. A tessellated B-rep decodes to bodies with shells and faces, where each face owns its mesh and has no exact surface. When CADIR does not admit a face without a carrier, a loss states it, and the meshes stay bound to the body.
+2. A tessellated B-rep decodes to one body that owns its meshes. `Face.surface` (`crates/cadmpeg-ir/src/topology.rs:708`) is mandatory, and a `TESSELLATED_FACE_SURFACE` can have no exact surface. So the first step keeps the shell and face structure in the mesh groups, and a loss states that the faces have no exact surface.
 3. A committed Edition 3 fixture and golden, and an evaluation when a maintainer asks for one.
 
 **Proposal.** Three pull requests: the Edition 3 fixture; the Edition 4 row with the unchanged vocabulary, which removes `source.dialect-unverified` for the entities that both editions share; the tessellated B-rep. The write target of Edition 4 can wait until a reading application needs it.
@@ -24,7 +24,7 @@ A comparison of the two published EXPRESS schemas gives these additions that cha
 **Acceptance.**
 
 - ER-02 is deleted, or states the remaining part. ER-01 is answered in `step.md`.
-- A minimal Edition 4 file with one tessellated solid decodes to one body whose face count equals the file.
+- A minimal Edition 4 file with one tessellated solid decodes to one product with one owned mesh per face, and with no `tessellation.item-undeclared`.
 - An entity that only Edition 4 defines gives a loss that names it, as today.
 
 **Sources.** [EXPRESS schema catalog](https://www.mbx-if.org/home/mbx/resources/express-schemas/). [Edition 4 schema](https://standards.iso.org/iso/ts/10303/-442/ed-7/tech/express/mim_lf.exp). [NIST PMI STEP files](https://www.nist.gov/document/nist-pmi-step-files). No public Edition 4 sample file was found.
