@@ -10,24 +10,24 @@ This issue collects the state of STEP, its PMI and the related exchange formats 
 
 | Area | Read | CADIR | Write | Issue |
 |---|---|---|---|---|
-| Link to an external part file | Silent | Yes | Silent for STEP sources, reported for others | new 01 |
-| Saved 3D views | Reported, 0 of 45 in the corpus | Mostly | No | new 02 |
-| Part 21 anchors | Silent | No | Silent | new 03 |
-| UUID attributes of AP242 Edition 4 | Reported | No | No | new 03 |
-| Colour of one occurrence | Reported, and the part colour is lost | Yes | Reported | new 04 |
-| User attributes with a unit | Reported, 54 in the corpus | No | No | new 05 |
-| User attributes on faces, edges, occurrences | Reported by record type only | Yes | No | new 05 |
+| Link to an external part file | Silent | Yes | Silent for STEP sources, reported for others | {{NEU-01}} |
+| Saved 3D views | Reported, 0 of 45 in the corpus | Mostly | No | {{NEU-02}} |
+| Part 21 anchors | Silent | No | Silent | {{NEU-03}} |
+| UUID attributes of AP242 Edition 4 | Reported | No | No | {{NEU-03}} |
+| Colour of one occurrence | Reported, and the part colour is lost | Yes | Reported | {{NEU-04}} |
+| User attributes with a unit | Reported, 54 in the corpus | No | No | {{NEU-05}} |
+| User attributes on faces, edges, occurrences | Reported by record type only | Yes | No | {{NEU-05}} |
 | User attributes and management data on parts | Yes | Yes | Reported as `info` | #233 |
 | Material, density | Yes | Yes | Reported | #233 |
-| Semantic text notes | Reported by record type only, 46 in the corpus | Partly | No | new 06 |
-| Kind of a drawn annotation; surface texture and weld symbols | Reported, 358 of 358 in the corpus | No | No | new 07 |
-| AP242 Edition 3 evidence, Edition 4 row, tessellated B-rep | Partly | Partly | Edition 3 only | new 08 |
-| `.stpZ`, `.stpA`, name for Domain Model XML | Refused | Not applicable | No | new 09 |
-| Counts of children, annotations and views | Reported by record type only | No | No | new 10 |
-| Composite plies | Wrong: plies become parts | No | No | new 11 |
-| JT, QIF, AP242 XML, PRC, U3D | No reader | Mostly | No | new 12, a question |
+| Semantic text notes | Reported by record type only, 46 in the corpus | Partly | No | {{NEU-06}} |
+| Kind of a drawn annotation; surface texture and weld symbols | Reported, 358 of 358 in the corpus | No | No | {{NEU-07}} |
+| AP242 Edition 3 evidence, Edition 4 row, tessellated B-rep | Partly | Partly | Edition 3 only | {{NEU-08}} |
+| `.stpZ`, `.stpA`, name for Domain Model XML | Refused | Not applicable | No | {{NEU-09}} |
+| Counts of children, annotations and views | Reported by record type only | No | No | {{NEU-10}} |
+| Composite plies | Wrong: plies become parts | No | No | {{NEU-11}} |
+| JT, QIF, AP242 XML, PRC, U3D | No reader | Mostly | No | {{NEU-12}}, a question |
 
-**Order.** 01, 03 (the loss code), 04 (the part colour) and 11 correct wrong or silent results, and each is small. 02, 06 and 07 complete the PMI of files that are already in the repository, so they need no new test data. 05, 09 and 10 are independent of the others. 08 can follow in parts.
+**Order.** {{NEU-01}}, {{NEU-03}} (the loss code), {{NEU-04}} (the part colour) and {{NEU-11}} correct wrong or silent results. {{NEU-02}}, {{NEU-06}} and {{NEU-07}} complete the PMI of files that are already in the repository, so the saved views, the notes and the annotation kinds need no new test data. {{NEU-05}}, {{NEU-09}} and {{NEU-10}} can follow. {{NEU-08}} can follow in parts.
 
 **Not proposed.** Kinematics, product configurations and inspection planning in STEP stay opaque and reported. I found no public sample files that show a common need. Part 28 XML stays refused, as `docs/formats/step.md` §1 decides.
 

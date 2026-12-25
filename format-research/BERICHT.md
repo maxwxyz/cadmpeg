@@ -64,7 +64,7 @@ Pfade ohne Präfix liegen unter `crates/cadmpeg-codec-step/src/`. "Eigene Datei"
 | Farben | erhalten | ja | erhalten | Korpus, `reader/presentation/` | keins | siehe nächste Zeile |
 | Farbe je Exemplar (`PRESENTATION_STYLE_BY_CONTEXT`) | Verlust gemeldet; **zusätzlich fällt die Grundfarbe des Körpers weg** (`reader/presentation.rs` 312-327: der überschriebene Stil wird verworfen, bevor feststeht, ob der überschreibende gelesen wird) | ja, `appearance_bindings` mit Exemplarpfad | Verlust gemeldet, `appearance.binding-instance-omitted` | `reader/presentation.rs` 372-376; eigene Datei, Gegenprobe ohne Kontextfarbe | keins | Auflösung je Exemplar |
 | Ebenen | erhalten | ja | erhalten, 19 mal `layer.item-without-carrier` | NIST 17 | keins | Einzelfälle |
-| Werkstoff und Masse | erhalten | ja | Verlust gemeldet, `export/arena.omitted` | `reader/validation/materials.rs` 105-110; `writer/target.rs` 686-730; eigene Datei | [#233](https://github.com/cadmpeg/cadmpeg/issues/233) nennt Attribute und Zeichnungen, Werkstoff nicht | Schreiber |
+| Werkstoffname und Dichte | erhalten | ja | Verlust gemeldet, `export/arena.omitted` | `reader/validation/materials.rs` 105-110; `writer/target.rs` 686-730; eigene Datei | [#233](https://github.com/cadmpeg/cadmpeg/issues/233) nennt Attribute und Zeichnungen, Werkstoff nicht | Schreiber |
 | Benutzerattribute am Teil, Text und Zahl | erhalten | ja | Verlust gemeldet, nur `info`: `attribute.source-record-not-written` | `integration_tests/user_attributes.rs`; eigene Datei | [#233](https://github.com/cadmpeg/cadmpeg/issues/233) | Schreiber |
 | Benutzerattribute mit Einheit | Verlust gemeldet, `user-attribute.unread`, 54 im Korpus | nein, Attributwert ohne Einheit | nein | `reader/user_attributes.rs` 30, 323 | keins | Einheit im Attributwert |
 | Benutzerattribute an Flächen, Kanten, Exemplaren | nur `opaque`, ohne `user-attribute.unread` | ja, Attributziel ist eine Entität | nein | eigene Dateien | keins | Leser |
@@ -127,7 +127,7 @@ Aufwand relativ: klein = ein PR in einem Modul, mittel = mehrere Module oder ein
 | 11 Verbundlagen | CAx-IF Composite 4.4 | keine unter klarer Lizenz | keine | klein |
 | 12 Weitere Formate | siehe Abschnitt 4 | siehe Abschnitt 4 | je Format | Frage |
 
-Empfohlene Reihenfolge beim Veröffentlichen: erst der Kommentar zu #2515 und Text 01, dann 03, 04 und 11 (Fehler mit kleinem Aufwand), dann 02, 06, 07 und der Kommentar zu #233, danach der Rest. Text 12 getrennt als Frage. 12 Issues auf einmal sind für ein Projekt dieser Größe viel. Eine Übersicht mit zunächst fünf Issues (01, 02, 03, 04, 11) wäre leichter anzunehmen.
+Empfohlene Reihenfolge der Bearbeitung: 01, 03, 04 und 11 (Fehler mit kleinem oder mittlerem Aufwand), dann 02, 06 und 07, danach der Rest. Max hat am 25.12.2026 entschieden, alle Texte zugleich zu veröffentlichen. Der Ablauf steht in `UEBERGABE.md`.
 
 ## 4. JT, QIF, PRC, 3D-PDF
 
@@ -181,7 +181,8 @@ Ich habe die JT-Referenz zur Prüfung der Bedingungen, der Segmenttabelle und de
 - Attribute, Werkstoff und Dichte beim Schreiben kommen als Kommentar zu #233 und nicht als neues Issue.
 - Platzhalter-Darstellungen, die beim Schreiben fehlen, stehen nur hier. Der Beleg liegt in Dateien außerhalb von `corpus/`, und der Verlust ist gemeldet.
 - `default_tolerance_table` (Allgemeintoleranzen) hat keinen eigenen Text. Der Verlust ist gemeldet, und es gibt keine freie Datei damit.
-- In `00-overview.md` stehen "new 01" bis "new 12" als Platzhalter für die späteren Issue-Nummern.
+- In `00-overview.md` sowie in den Texten 08 und 10 stehen Platzhalter der Form `{{NEU-01}}` für die späteren Issue-Nummern.
+- Die Texte bleiben auf dem Stand `5280e400`. Upstream-main steht inzwischen auf `2a561d66` (vier Commits weiter). Von den genannten Quelldateien hat sich nur `crates/cadmpeg-codec-step/src/export.rs` geändert. Die Stelle in Text 01 liegt dort 7 Zeilen weiter oben. Die Läufe habe ich auf dem neuen Stand nicht wiederholt.
 
 **Nicht geprüft**
 
@@ -196,16 +197,16 @@ Ich habe die JT-Referenz zur Prüfung der Bedingungen, der Segmenttabelle und de
 
 ## 8. Offene Fragen
 
-1. **Sollen alle 12 Issues auf einmal erscheinen?** Empfehlung: nein. Zuerst die Übersicht mit 01, 02, 03, 04 und 11, dazu die beiden Kommentare. Die übrigen nach der ersten Rückmeldung.
-2. **Will SolidCraft JT über cadmpeg beziehen?** Empfehlung: ja, aber erst nach der Antwort auf Text 12. Ohne Zusage der Maintainer lohnt keine Vorarbeit.
-3. **Ist die JT-Referenz von Siemens unter `LEGAL.md` zulässig?** Empfehlung: den Maintainern überlassen und bis dahin keinen JT-Code auf ihrer Grundlage schreiben.
-4. **Gehören gespeicherte Ansichten in das neutrale Modell?** `cadir-v11.md` 1675 behandelt die Kamera einer Anordnung als Anzeigeeinstellung. Empfehlung: ja, weil eine PMI-Ansicht festlegt, welche Anmerkungen zusammengehören. Die Frage steht in Text 02.
-5. **Wer reicht Testdateien ein?** Für externe Teiledateien, Exemplarfarben und Rauheits- oder Schweißsymbole wären kleine CC0-Dateien aus FreeCAD oder einem anderen Programm hilfreich. Empfehlung: zwei bis drei Dateien von dir, jeweils unter 1 MiB, mit den Angaben aus `corpus/README.md`.
+1. **Will SolidCraft JT über cadmpeg beziehen?** Empfehlung: ja, aber erst nach der Antwort auf Text 12. Ohne Zusage der Maintainer lohnt keine Vorarbeit.
+2. **Ist die JT-Referenz von Siemens unter `LEGAL.md` zulässig?** Empfehlung: den Maintainern überlassen und bis dahin keinen JT-Code auf ihrer Grundlage schreiben.
+3. **Gehören gespeicherte Ansichten in das neutrale Modell?** `cadir-v11.md` 1675 behandelt die Kamera einer Anordnung als Anzeigeeinstellung. Empfehlung: ja, weil eine PMI-Ansicht festlegt, welche Anmerkungen zusammengehören. Die Frage steht in Text 02.
+4. **Wer reicht Testdateien ein?** Für externe Teiledateien, Exemplarfarben und Rauheits- oder Schweißsymbole wären kleine CC0-Dateien aus FreeCAD oder einem anderen Programm hilfreich. Empfehlung: zwei bis drei Dateien von dir, jeweils unter 1 MiB, mit den Angaben aus `corpus/README.md`.
 
 ## 9. Texte
 
 | Datei | Inhalt |
 |---|---|
+| `UEBERGABE.md` | Ablauf für das Veröffentlichen |
 | `00-overview.md` | Übersichts-Issue mit Tabelle und Reihenfolge |
 | `kommentar-233.md` | STEP-Schreiber: Attribute fehlen weiter, Meldung nur `info`, Werkstoff und Dichte ergänzen |
 | `kommentar-2515.md` | STEP hat denselben Fall, Votum für ein Verweisfeld |

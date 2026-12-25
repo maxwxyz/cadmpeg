@@ -29,4 +29,4 @@ The AP242 files under `corpus/nist-pmi/step/` show the value of the PMI counts. 
 
 **Sources.** [CAx-IF Recommended Practices, Geometric and Assembly Validation Properties 4.6](https://www.mbx-if.org/home/wp-content/uploads/2024/05/rec_prac_gvp_v46.pdf), sections 4 and 7. [PMI 4.1](https://www.mbx-if.org/home/wp-content/uploads/2024/06/rec_pracs_pmi_v41.pdf), sections 10.1 and 10.2.
 
-**Depends on.** The comparison of views needs the reading of saved views.
+**Depends on.** The comparison of views needs the reading of saved views ({{NEU-02}}).

@@ -8,7 +8,7 @@ A comparison of the two published EXPRESS schemas gives these additions that cha
 
 - **Tessellated B-rep:** `TESSELLATED_CLOSED_SHELL`, `TESSELLATED_OPEN_SHELL`, `TESSELLATED_FACE_SURFACE`, `TESSELLATED_EDGE_CURVE`, `TESSELLATED_VERTEX_POINT`, `TESSELLATED_BREP_SHAPE_REPRESENTATION`. The first is a `CLOSED_SHELL` and can bound a `MANIFOLD_SOLID_BREP`. With such a solid the present decoder gives no body, detached meshes, `record.undecoded` and `tessellation.item-undeclared`. The model has lost its topology.
 - **Hybrid B-rep:** `HYBRID_BREP_SHAPE_REPRESENTATION` and its assignments, for a model with exact and tessellated faces.
-- **Persistent identifiers:** `UUID_ATTRIBUTE` and subtypes (separate issue).
+- **Persistent identifiers:** `UUID_ATTRIBUTE` and subtypes ({{NEU-03}}).
 - **PMI:** `GEOMETRIC_TOLERANCE_RELATED_TO_EDGE`, `LIMITED_LENGTH_AREA_INDICATOR`, `DIRECTION_FEATURE_TOLERANCE_ZONE`, `DATUM_SYSTEM_FOR_COMPOSITE_GROUP_ELEMENT`.
 
 **Edition 3.** No CAD application is necessary for the fixture. A small self-written Part 21 file that declares `{ 1 0 10303 442 4 1 4 }` closes the first part of ER-02. For an evaluation, the NIST archive of STEP files that `corpus/nist-pmi/README.md` lists also holds Edition 3 files, which the present subset excludes. Most of them are larger than the 1 MiB limit for `corpus/`, so `cadmpeg/corpus` is the place for them.
