@@ -1,0 +1,1500 @@
+4937	OPEN	raykholo	f3d: cut a counted ring curve at the end points of the other ring curves
+4936	OPEN	pcurve	Read each FreeCAD, Onshape and drawing value in one place, and correct what the copies got wrong
+4935	OPEN	pcurve	Decode CATIA cavities, holes and reversed edges with the right shape
+4934	OPEN	pcurve	Read a damaged Fusion file as far as it goes
+4933	OPEN	pcurve	iges: keep offset surfaces, closed arcs and plane-face directions that decoding lost
+4932	MERGED	pcurve	Read Parasolid bodies the same way in every format that stores them
+4931	OPEN	raykholo	f3d: test the losses that no test reached
+4930	OPEN	raykholo	f3d: read a packed normal stream that carries the Z flag itself
+4929	OPEN	raykholo	f3d: read an offset over a helix surface that stores no cache
+4928	OPEN	raykholo	iges: write the faces of a sheet body with several shells
+4927	OPEN	pcurve	Read formulas, units and extrude limits the same way in every format
+4926	OPEN	zorbathut	f3d: read a profile ring of which a curve was changed after the pick
+4925	MERGED	pcurve	Read the faces, edges and vertices that a Fusion feature picks by one rule
+4924	MERGED	pcurve	Read and write USD shapes, materials and layers without silent changes
+4923	MERGED	pcurve	Correct six wrong readings of STEP and Parasolid files
+4922	MERGED	pcurve	Correct six wrong readings of FreeCAD and Onshape documents
+4921	MERGED	raykholo	f3d: end a constraint's operand locator at its path record
+4920	OPEN	oursland	sldprt: state the edges of a fillet and a chamfer that their identities name
+4919	MERGED	raykholo	freecad: fold a sheet back from the state before the fold, also over round cuts
+4918	MERGED	oursland	sldprt: read the end condition of a revolve and the turn sense of a revolved surface
+4917	MERGED	raykholo	f3d: place later occurrences that store the identity flag
+4916	MERGED	raykholo	f3d: read the 24-byte identity head of a member-run sketch placement
+4915	MERGED	pcurve	rhino: decode the bodies and annotations of Rhino 1 and the blocks of Rhino 2 to 4
+4914	MERGED	pcurve	Answer questions about sketch curves in one place
+4913	MERGED	pcurve	f3d: settle scope owners, chamfer set layouts and symmetric Extrude words, and read a symmetric Boolean Revolve
+4912	MERGED	pcurve	Read each CATIA geometry record the same way on every decode route
+4911	MERGED	pcurve	Resolve Fusion fillets, copied bodies and appearances from one reading of the design history
+4910	MERGED	raykholo	asm: keep the face sense on the inner sheet of a self-intersecting torus
+4909	MERGED	pcurve	Read SOLIDWORKS holes, sheet metal, fillets and patterns more completely
+4908	MERGED	raykholo	freecad: keep the count of an uneven pattern and bind a stage's value from CAM
+4907	MERGED	pcurve	Keep suppressed parts, colors and materials right when converting assemblies
+4906	MERGED	oursland	sldprt: keep the whole angles of a circular pattern of two directions
+4905	MERGED	oursland	sldprt: take the face that the plane of a feature mirror names
+4904	OPEN	oursland	sldprt: state a wall with a thickness on each side of an open profile
+4903	OPEN	oursland	sldprt: read whether a loft merges its result
+4902	MERGED	oursland	sldprt: take the plane that a pattern's direction reference names
+4901	OPEN	oursland	sldprt: state the references of a plane that constraints place
+4900	MERGED	oursland	sldprt: name the faces of the second class of derived faces
+4899	MERGED	raykholo	freecad: read distances between vertices and edges of a drawing view
+4898	OPEN	zorbathut	f3d: read the Coil scopes of the version-4 placement
+4897	MERGED	zorbathut	f3d: read a circular pattern whose stream writes typed references
+4896	MERGED	raykholo	iges: write the model when a construction input has no solved geometry
+4895	MERGED	pcurve	creo: read the components, compressed bodies, and curve samples of legacy ASCII files
+4894	OPEN	zorbathut	f3d: name the component of the parent of an offset construction plane
+4893	MERGED	pcurve	Read each Inventor record in one place, and stop losing what the copies missed
+4892	MERGED	raykholo	freecad: state the filled Draft outline that a step takes as a sketch
+4891	MERGED	raykholo	freecad: keep a bound offset angle live about every stored axis
+4890	MERGED	raykholo	f3d: compare a fixed Fillet radius with its parameter in millimetres
+4889	OPEN	pcurve	shapr3d: detect Shapr3D workspace archives and inspect their SQLite catalog
+4888	MERGED	raykholo	freecad: state a cylinder on a flat face between linked files
+4887	MERGED	oursland	sldprt: take a thin cut as a subtraction by its class
+4886	MERGED	pcurve	step: read seam pcurves, product management data, and the AP214 draft identifier
+4885	MERGED	raykholo	f3d: select the face inside a clockwise exterior loop
+4884	OPEN	zorbathut	f3d: take an occurrence pose from the table entry at the timeline marker
+4883	OPEN	pcurve	Remove low-signal tests across workspace crates
+4882	MERGED	oursland	sldprt: keep the draft angle of the second direction of an extrude
+4881	OPEN	oursland	sldprt: read the direction, the faces and the edges of a draft
+4880	MERGED	zorbathut	f3d: let a cap behind the start plane support an Extrude target
+4879	MERGED	zorbathut	f3d: name the component of a Mirror plane that belongs to another component
+4878	OPEN	zorbathut	f3d: divide a profile ring once where a line touches a circle
+4877	MERGED	zorbathut	f3d: state the timeline of the design before that of its flat pattern
+4876	MERGED	raykholo	f3d: state several consumed bodies of a Base Feature that no pair names
+4875	MERGED	zorbathut	f3d: read a new-body Extrude start that stores no start face
+4874	MERGED	zorbathut	f3d: resolve the removed faces of a Shell with a tangent chain
+4873	OPEN	zorbathut	f3d: read a profile ring that closes against the flags of some lines
+4872	MERGED	zorbathut	f3d: read a profile ring around one part of a Sketch loop
+4871	MERGED	pcurve	measure: hoist face span bases, precompute analytic trig, specialize span power, and parallelize ring checks
+4870	MERGED	zorbathut	docs: a Fillet set record names its radius owner
+4869	OPEN	zorbathut	f3d: state a pattern of components with its seeds and copies
+4868	MERGED	zorbathut	f3d: read the face seeds of a pattern behind its parameter owners
+4867	MERGED	oursland	parasolid: run the interval of an isoparametric pcurve with its coedge
+4866	MERGED	raykholo	freecad: state a plane normal to an edge on each class of curve
+4865	OPEN	zorbathut	f3d: read an Extrude target in a component that no feature edits
+4864	MERGED	zorbathut	f3d: drop an Extrude target plane that runs along the travel
+4863	MERGED	raykholo	freecad: state each Draft object with a stored shape as a feature
+4862	MERGED	raykholo	step: write the faces of an extrusion that has no solved surface
+4861	MERGED	pcurve	perf(f3d): fuse design-intent history sweeps, overlap stages, and adapt checkpoints
+4860	MERGED	raykholo	f3d: name the helix surface behind the parameter curves of a modeled thread
+4859	OPEN	pcurve	chore: remove tautological comments across crates
+4858	MERGED	pcurve	f3d: parallelize compact state walks and scope overlay indexing
+4857	MERGED	raykholo	freecad: draw center lines with their adjustment and read cosmetic curves with Y up
+4856	MERGED	raykholo	freecad: read the stored switches and offsets that a formula names
+4855	MERGED	raykholo	freecad: keep sketch constraints native where their curves do not fit
+4854	MERGED	Lucasfrit	onshape: read mirror constraints and sketch points tied to the model
+4853	MERGED	pcurve	nx: read the selected state and entity lineage from the main line
+4852	MERGED	pcurve	inventor: read face drafts, boundary patches, and mirrors of fillets
+4851	MERGED	raykholo	f3d: state the line or face and the angle of a work plane
+4850	MERGED	pcurve	catia: place unlisted features by their owner and settle six datum definitions
+4849	MERGED	pcurve	perf(f3d): block-paged CoW history storage, cached indexes, and stream type table
+4848	MERGED	pcurve	ir, asm, measure: speed up lookups, framing, and curve evaluation
+4847	MERGED	raykholo	ir: replay a separable sum whose rounding error overflows
+4846	OPEN	zorbathut	f3d: keep a profile loop with a spline beside a curve with a free end
+4845	MERGED	pcurve	Keep trimming curves, pole faces and joints when a model is read or exported
+4844	MERGED	Lucasfrit	onshape: a Boolean takes no slot of the compressed query value table
+4843	MERGED	pcurve	edrawings: read bodies, assemblies, appearance, drawings, and annotations from real files
+4842	CLOSED	oursland	sldprt: name the faces that a cut with a surface parts
+4841	OPEN	oursland	sldprt: take the faces that a shell removes from its first list
+4840	OPEN	oursland	sldprt: state the sketches and the faces of a projected curve
+4839	MERGED	oursland	sldprt: take the child sketches and the edges that a feature object names
+4838	MERGED	raykholo	f3d: count no Emboss scope as uninterpreted when its operation is stated
+4837	MERGED	pcurve	f3d: settle position, feature, mesh and assembly assumptions from stored records
+4836	MERGED	raykholo	alibre: state equations, units, and assembly parameters
+4835	MERGED	pcurve	f3d: count 23 profile counters so that main builds again
+4834	MERGED	pcurve	f3d: update ProfileGeometryWork::counters array length to 23
+4833	CLOSED	zorbathut	f3d: fix the length of the selection counter arrays
+4832	MERGED	raykholo	f3d: keep no carrier options on a work axis whose line and inputs are stated
+4831	CLOSED	pcurve	ir, asm, measure: speed up lookups, framing, and curve evaluation
+4830	MERGED	raykholo	f3d: read an orthogonal taper whose reference helix stores no cache
+4829	MERGED	oursland	sldprt: read the curves and the conditions of a fill surface
+4828	MERGED	oursland	sldprt: read the edges, the end and the method of a surface extension
+4827	MERGED	raykholo	freecad: read a sheet metal wall that is unfolded, cut, and folded back
+4826	MERGED	oursland	sldprt: name the edges that have an identity of their own
+4825	MERGED	oursland	sldprt: take the free points that a hole drills as its positions
+4821	OPEN	dmcdermo36	step: leave unbounded sentinel lines out of the construction set
+4820	MERGED	raykholo	ir: give the flat pattern of a names test its bend allowance
+4819	CLOSED	pcurve	perf(f3d): block-paged CoW history storage, cached indexes, and stream type table
+4818	MERGED	johannesheesterman	sldprt: follow a long chain of linked sketch markers without nesting
+4817	MERGED	pcurve	f3d: settle parameter, sketch, appearance and settings assumptions from stored records
+4816	MERGED	raykholo	solidedge: keep the copies of an assembly pattern that does not read
+4815	MERGED	raykholo	sldprt: share the maps of the feature archive walk with its snapshots
+4814	MERGED	pcurve	Keep constraints, picks, joints and curved faces when a model changes format
+4813	MERGED	raykholo	f3d: read placement carriers that store the identity marker
+4812	MERGED	raykholo	f3d: read an external occurrence's own pose when its owners come first
+4811	MERGED	raykholo	f3d: state every curve of a spatial sketch
+4810	MERGED	oursland	sldprt: name the bodies that a hole scope gives by identifiers alone
+4809	MERGED	oursland	sldprt: read a sketch plane record that holds the handle of its plane
+4808	MERGED	oursland	sldprt: take the sketch class that the archive walk reads
+4807	MERGED	oursland	sldprt: take the length that a display object shows for a dimension without a scalar
+4806	MERGED	oursland	sldprt: end a modeled thread at the edge that its reference names
+4805	MERGED	oursland	sldprt: name the faces of the bodies that a split parts
+4804	MERGED	johannesheesterman	parasolid: admit a full circle ring whose limits are rounded
+4803	MERGED	oursland	sldprt: read the pitch of a cosmetic thread from its values
+4802	MERGED	oursland	sldprt: state the fixed face of a flat pattern
+4801	MERGED	raykholo	freecad: read perpendicular ends, spline knots, and conic centers of a sketch
+4800	MERGED	raykholo	freecad: decode Part fillets and chamfers with several sizes, and Draft clones
+4799	MERGED	raykholo	freecad: name the title-block field of a template text and keep cosmetic line formats
+4798	MERGED	raykholo	freecad: read link materials, line and point styles, and the materials of a Tip
+4797	MERGED	raykholo	freecad: read a distance joint between parts of linked files
+4796	MERGED	raykholo	freecad: state what a plane normal to an edge or tangent to a cylinder is attached to
+4795	MERGED	raykholo	alibre, sldprt: read the radius law of a variable fillet beside a cylinder
+4794	MERGED	oursland	sldprt: read the arcs of a 3D sketch and the curves that a sweep path names
+4793	MERGED	raykholo	alibre: state the loft and sweep settings that the stored faces prove
+4792	MERGED	JulienMaille	creo: decode compact cones, quilt chains and sampled arcs
+4791	MERGED	raykholo	alibre: read the components, configurations, and nested mates of an assembly
+4790	MERGED	raykholo	freecad: read formulas with functions, and the parameters of bound offsets and helixes
+4789	MERGED	oursland	sldprt: read the face that gives the direction of a linear pattern
+4788	MERGED	oursland	sldprt: type an unbound dimension that its scalars hold as plain reals
+4787	MERGED	pcurve	Keep faces, edges, features and formulas when a model changes format
+4786	MERGED	raykholo	freecad: state the K-factor and the mitred corner of sheet metal walls
+4785	MERGED	zorbathut	f3d: take the own face of an Extrude limit recipe before a bound face of another body
+4784	MERGED	zorbathut	f3d: accept 0 as a delimiter in face recipe nodes that name their edge
+4783	OPEN	zorbathut	f3d: state an Extrude start face that lies in another component
+4782	OPEN	zorbathut	f3d: read an Extrude target in a component that a PCB item creates
+4781	MERGED	zorbathut	f3d: take the caps of an Extrude within its travel
+4780	MERGED	raykholo	freecad: state the parameters of the patterns in a MultiTransform
+4779	MERGED	pcurve	f3d: optimize history replay, topology indexes, and F3Z merge
+4778	MERGED	zorbathut	f3d: start a Hole on the face that its drilling step replaces
+4777	MERGED	zorbathut	f3d: leave the working bodies of the kernel out of the design states
+4776	MERGED	zorbathut	f3d: state a Mirror plane of another component in the frame of the Mirror
+4775	MERGED	raykholo	f3d: name the source of a projected sketch curve by its stored identity
+4774	OPEN	TheApache142857	f3d: read which faces end a one-sided Extrude at its target
+4773	OPEN	TheApache142857	f3d: report a feature output as unbound only where no stored state holds the body
+4772	MERGED	zorbathut	f3d: read the third separator value of a face recipe
+4771	MERGED	zorbathut	f3d: state the stored names of bodies whose scene node comes later
+4770	MERGED	zorbathut	f3d: take the own face of a Delete Face member whose recipe also fits a kept face
+4769	OPEN	zorbathut	f3d: read the body that a recipe with further items names
+4768	MERGED	zorbathut	f3d: read the specification of a version-0 Chamfer scope
+4767	MERGED	zorbathut	ir: leave an occurrence after the rollback out of the current product
+4766	MERGED	zorbathut	f3d: read pattern payloads without a direction-two record or a seed reference
+4765	MERGED	zorbathut	f3d: state the target bodies of a Boolean Sweep and read its short scope body
+4764	OPEN	TheApache142857	f3d: read versions 0, 1, and 2 of the ExternalDerived record
+4763	MERGED	oursland	sldprt: settle more Booleans by the stored states
+4762	CLOSED	pcurve	f3d: optimize history replay, topology indexes, and F3Z merge
+4761	OPEN	TheApache142857	solidcraft: export a part beside an external document as a part
+4760	MERGED	zorbathut	f3d: state an own feature for each component that a timeline item edits
+4759	MERGED	pcurve	f3d: read datum and feature assumptions from stored records
+4758	MERGED	zorbathut	f3d: state why the profile of a Loft or a Sweep is unresolved
+4757	MERGED	zorbathut	f3d: say what the removal of a component occurrence does
+4756	MERGED	zorbathut	f3d: state a component paste from its occurrence relation
+4754	MERGED	zorbathut	f3d: read a Base Feature without bodies that stores a property block
+4753	MERGED	zorbathut	f3d: name the feature and the reason of every native Extrude profile
+4752	MERGED	zorbathut	f3d: read counted profile members of kind 0
+4751	MERGED	zorbathut	f3d: select the faces of an Extrude profile by their own names
+4750	MERGED	zorbathut	f3d: read an Extrude profile of a spatial Sketch
+4749	MERGED	raykholo	f3d: read sketch derivations with marked item tails
+4748	MERGED	zorbathut	ir, f3d: keep Sketch regions whose curves touch within the cut tolerance
+4747	MERGED	zorbathut	f3d: state why the profile of a Revolve is unresolved
+4746	MERGED	zorbathut	f3d: state the Sketch text that a profile picks, not the whole Sketch
+4745	MERGED	oursland	sldprt: read the drafts of both directions of an extrude
+4744	MERGED	oursland	sldprt: name the bodies that a hole cuts and a body pattern repeats
+4743	MERGED	oursland	sldprt: take the reference face of a chamfer that its solid shows
+4742	MERGED	raykholo	f3d: read the source bodies of a paste from its body groups
+4741	MERGED	raykholo	catia: withhold a profile sketch whose member identity disagrees
+4740	MERGED	raykholo	f3d: report a Mirror's origin plane that its own component does not state
+4739	MERGED	oursland	sldprt: read the plane reference of a body mirror
+4738	MERGED	oursland	sldprt: read the direction and the end of an extrusion along a named direction
+4737	MERGED	oursland	sldprt: read a hole data record with the third control word 3
+4736	MERGED	JulienMaille	creo: keep body-owned faces and split nested planar regions
+4735	MERGED	JulienMaille	creo: expose assembly member configuration names
+4734	MERGED	pcurve	parasolid: count only a shell's own points as its loose points
+4733	MERGED	pcurve	solidedge: read more of parts and assemblies, and state precisely what stays unread
+4732	MERGED	pcurve	Keep shape, placement, colours and properties when a model changes format
+4731	MERGED	pcurve	ir,measure,registry,asm: share ModelIndex, phase large checks, and cut validation overhead
+4730	CLOSED	pcurve	Keep placements, colours, tolerances and properties when a model changes format
+4729	MERGED	raykholo	f3d: say when a display override belongs to an unread document
+4728	MERGED	zorbathut	f3d: take the state of a paste object from the Base Feature that it links
+4727	MERGED	zorbathut	f3d: hold the stored state at a component Remove, a derive, and a mesh import
+4726	MERGED	pcurve	Read design history, CATIA geometry records and repeated ids by one rule each
+4725	MERGED	pcurve	Keep bodies, history and files that a conversion lost
+4724	MERGED	zorbathut	f3d: read a Symmetric Revolve that joins, cuts or intersects
+4723	OPEN	zorbathut	f3d: state the placement of a Revolve's profile and axis at the pick
+4722	OPEN	zorbathut	f3d: read an assembly constraint of a displaced occurrence
+4721	MERGED	raykholo	freecad: divide a Draft polar array of 360 degrees into equal steps
+4720	MERGED	zorbathut	f3d: bind the closed edge that a recipe without endpoint clauses names
+4719	MERGED	zorbathut	f3d: state the placement of a profile that a component picked before it moved
+4718	MERGED	zorbathut	f3d: read an Extrude profile from the pieces that its stored rings name
+4717	OPEN	zorbathut	f3d: state a Hole and a work axis in the frame of their component
+4716	MERGED	zorbathut	f3d: name the feature whose profile depends on coincident curves
+4715	MERGED	oursland	sldprt: read the profile input of thin and surface sweeps
+4714	MERGED	oursland	sldprt: take the extrusion class that the archive walk reads
+4713	OPEN	raykholo	sldprt: read the points and the reference of a sketch-driven pattern
+4712	OPEN	volcanonotorious	sldprt: read the sketch, side, direction, end and draft angle of a rib
+4711	OPEN	volcanonotorious	sldprt: read the seeds and the copies of a fill pattern
+4710	OPEN	volcanonotorious	sldprt: read the end position from the last modified body
+4709	MERGED	oursland	sldprt: read two-way revolves and circular patterns of two directions
+4708	MERGED	zorbathut	f3d: read the entries of a body recipe that closes a body member
+4707	OPEN	oursland	sldprt: take the wall of a shell with zero closing bytes as inside
+4706	OPEN	oursland	sldprt: state one set of edges for each radius of a fillet
+4705	MERGED	oursland	sldprt: name the sketch line that the axis of a circular pattern holds
+4704	MERGED	zorbathut	f3d: read operand records whose status record is a separate record
+4703	OPEN	volcanonotorious	sldprt: read the class of a feature dimension from its token
+4702	OPEN	volcanonotorious	sldprt: read the suppression flag of blocks with inputs written in place
+4701	MERGED	raykholo	f3d: read a Revolve scope that creates several bodies
+4700	MERGED	pcurve	Give repeated rules of the CAD readers and writers one home
+4699	MERGED	oursland	sldprt: read face fillets, full rounds and the faces of an edge fillet
+4698	MERGED	oursland	sldprt: read the sketch path of a sweep that is one chain
+4697	OPEN	zorbathut	f3d: take the direction of an Extrude with an opposed normal from its caps
+4696	CLOSED	pcurve	sldprt: read each SOLIDWORKS feature fact through one definition
+4695	CLOSED	pcurve	Keep the outlines of CATIA faces when a part is converted to USD
+4694	CLOSED	pcurve	Read each Fusion design record through one definition
+4693	OPEN	oursland	sldprt: read the sections that a loft lists
+4692	MERGED	oursland	sldprt: name the faces of a body that comes from another document
+4691	CLOSED	pcurve	ir: give derived x axes, axis frames and plane comparison one home
+4690	MERGED	raykholo	freecad: read sheet metal corner reliefs and flat patterns
+4689	CLOSED	pcurve	ir: list the fields of each design type in one place
+4688	CLOSED	pcurve	ir: find the regions of a sketch in one place
+4687	MERGED	zorbathut	f3d: state an Extrude limit face that lies in another component
+4686	MERGED	raykholo	f3d: read the face recipe of a work plane or axis in its input state
+4685	MERGED	zorbathut	f3d: link a derive of a single .f3d to its source document
+4684	MERGED	zorbathut	f3d: state the grounding and the timeline names of linked occurrences
+4683	MERGED	zorbathut	f3d: read the extent and the symmetric measure of the older Extrude prologue
+4682	CLOSED	pcurve	brep: build and edit B-rep bodies by one set of rules
+4681	MERGED	zorbathut	f3d: read an Extrude profile whose lines were lengthened after the pick
+4680	CLOSED	zorbathut	f3d: end a cut sketch curve at the end of the curve that it touches
+4679	MERGED	raykholo	f3d: state the solved plane of a Mirror on a face or an origin plane
+4678	MERGED	raykholo	alibre: state a linear radius of a variable fillet where its blend proves it
+4677	MERGED	raykholo	f3d: read Fillet sets whose flag run has a zero flag or nonzero padding
+4676	MERGED	zorbathut	f3d: read all stored evidence for a Loft or Sweep edge whose name several edges carry
+4675	MERGED	zorbathut	f3d: name the entity that gives a circular pattern its axis
+4674	MERGED	pcurve	ir: place parts and meshes by one set of rules
+4673	OPEN	oursland	sldprt: read the faces and the motion of a face move
+4672	MERGED	zorbathut	f3d: name the exactness of a resolved pick by the path of its field
+4671	MERGED	zorbathut	f3d: bind edge flanges and hems by the endpoint clauses of their recipes
+4670	OPEN	raykholo	f3d: measure a member-run sketch from its stored origin on every plane
+4669	MERGED	zorbathut	f3d: commit every state that the timeline reaches out of walk order
+4668	OPEN	oursland	sldprt: read the operands and the closing words of surface features
+4667	MERGED	zorbathut	ir: let a solid feature join a body that an earlier feature emptied
+4666	MERGED	zorbathut	f3d: state what is known of the bodies before the first item of a history
+4665	OPEN	oursland	sldprt: read inch fractions and the renamed pitch of a helix
+4664	MERGED	zorbathut	f3d: state why an Extrude profile of Sketch curves keeps its native pick
+4663	MERGED	zorbathut	f3d: read an Extrude profile from the outline of its picked parts
+4662	MERGED	zorbathut	f3d: read a stored profile ring that lists two curves along one another
+4661	MERGED	zorbathut	f3d: read an Extrude profile of Sketch curves as no body face
+4660	MERGED	raykholo	freecad: read a sketch line or an edge as the axis of a feature
+4659	MERGED	zorbathut	f3d: read the renamed scope tails whose reference slot is filled or omitted
+4658	MERGED	zorbathut	f3d: state the bodies after a body removal that stores no history state
+4657	MERGED	raykholo	freecad: read sheet metal walls, base walls, and folds
+4656	MERGED	zorbathut	f3d: read the discriminator of persistent tags and recipe names
+4655	MERGED	oursland	sldprt: read zero lengths and noted diameters from their records
+4654	MERGED	zorbathut	f3d: read body histories whose head stores the state identity 0
+4653	MERGED	zorbathut	f3d: select the faces of a healed Delete Face from its transition
+4652	MERGED	oursland	sldprt: take the selected bodies of a body deletion as deleted
+4651	MERGED	pcurve	f3d: settle presentation owners, body links, projections and decal normals from stored records
+4650	MERGED	oursland	sldprt: name the faces of ten more identity classes
+4649	MERGED	oursland	sldprt: take the walked face of another document beside a surface selection
+4648	MERGED	oursland	sldprt: read the tools and the bodies of a body split
+4647	MERGED	oursland	creo: withhold only the faces that an unproved curve bounds, not every connected face
+4646	MERGED	oursland	creo: keep the surface rows after a prototype field of unknown length, and the body faces of a used-up quilt
+4645	MERGED	pcurve	Reuse compiled crates when testing one crate
+4644	MERGED	zorbathut	f3d: state a solid-body Silhouette Split that cuts by one plane
+4643	MERGED	zorbathut	f3d: state the cut of a Split Face by Sketch curves
+4642	MERGED	zorbathut	f3d: name the origin entity or Work Plane that gives a surface direction
+4641	MERGED	zorbathut	f3d: read the edge that an edge recipe names by its own reference
+4640	MERGED	zorbathut	f3d: read the pieces that a Trim removes from its piece lists
+4639	MERGED	raykholo	solidedge: read the cut option of a sheet-metal cutout
+4638	MERGED	zorbathut	f3d: give the dimension of a sketch without a Sketch scope its owner
+4637	MERGED	zorbathut	f3d: state the lock and the light bulb of a joint on its feature
+4636	MERGED	raykholo	freecad: name the expression bindings that no parameter holds
+4635	MERGED	raykholo	freecad: read a text used as a profile as a sketch
+4634	MERGED	raykholo	parasolid: refine the chart copy that bounds a trimmed curve
+4633	MERGED	raykholo	alibre: count a 3D sketch as a sketch when a feature makes the first body
+4632	MERGED	zorbathut	f3d: read the parting lines of current Drafts, and both angles of a fixed one
+4631	MERGED	zorbathut	f3d: read path-pattern settings of every length, symmetric runs and feature seeds
+4630	OPEN	zorbathut	f3d: read Extrude profiles bounded by ellipses, and the regions of two Sketches
+4629	MERGED	zorbathut	f3d: state the entity that each input of a work axis, work point or frame picks
+4628	MERGED	zorbathut	f3d: state the parameters of a timeline item without a parameter scope
+4627	MERGED	zorbathut	f3d: read the up axis and the unit system behind the AssetSettings lists
+4626	MERGED	zorbathut	f3d: place the occurrence of a component without a current body
+4625	OPEN	zorbathut	f3d: state a component mirror as a mirror of its seed
+4624	MERGED	zorbathut	f3d: state the source and the move of a cut and paste of bodies
+4623	MERGED	zorbathut	f3d: name timeline items as Fusion shows them
+4622	MERGED	zorbathut	f3d: state which place of its target ends an Extrude side
+4621	OPEN	zorbathut	f3d: state the stationary face and the bends of an Unfold
+4620	MERGED	pcurve	Build only the affected crates when checking goldens
+4619	MERGED	zorbathut	f3d: state a version-7 Contour Flange as a contour flange
+4618	MERGED	zorbathut	f3d: read Rip and Corner Closure
+4617	MERGED	pcurve	ir,f3d: share NURBS payloads via Arc, splice slot repeats in place, and cut hashing/ID overhead
+4616	MERGED	pcurve	release: cap cargo jobs and omit debuginfo in publish-crates
+4615	CLOSED	pcurve	sldprt: use the shared fixtures in the component path test
+4614	OPEN	TheApache142857	f3d: read sketch splines in both member layouts and both reference spellings
+4613	MERGED	zorbathut	f3d: read Revolves with several result bodies and with a negative second angle
+4612	MERGED	zorbathut	f3d: read circular patterns about a face or an edge, and with a negative or symmetric angle
+4611	MERGED	zorbathut	f3d: read a mesh with quads
+4610	MERGED	zorbathut	f3d: state the width of an edge flange along complete edges
+4609	MERGED	zorbathut	f3d: state the name, relief and corner values of a sheet-metal rule
+4608	MERGED	zorbathut	f3d: read an Extrude with a distance on side one and a face on side two
+4607	OPEN	zorbathut	f3d: state the body faces that an Extrude profile selects beside a sketch region
+4606	MERGED	zorbathut	f3d: take the surfaces that a Stitch joins out of the current model
+4605	MERGED	TheApache142857	f3d: read new-component groups with rows, step flags and typed references
+4604	MERGED	zorbathut	f3d: select a limit face by the names that its recipe stores for it
+4603	MERGED	zorbathut	f3d: look up entity offsets and placed sketches in tables
+4601	OPEN	volcanonotorious	sldprt: read the Corner Relief, the Hem and two more flange forms
+4600	MERGED	zorbathut	f3d: direct a partial Revolve by the parts of the curves that bound its profile
+4599	MERGED	raykholo	step: write the shells of a region by their measured role
+4598	MERGED	raykholo	solidedge: name each construction body in its loss
+4597	OPEN	TheApache142857	f3d: read the owner-backed Scale record in one member order
+4596	MERGED	TheApache142857	f3d: read Decal placement records that omit the zero bytes or use typed references
+4595	OPEN	TheApache142857	f3d: read the Thread scope record in one member order
+4594	MERGED	zorbathut	f3d: read Torus primitives of every operation in their support frame
+4593	MERGED	zorbathut	f3d: state the axis of a partial Revolve whose region is unresolved
+4592	MERGED	zorbathut	f3d: charge an unstated pose per instance
+4591	MERGED	zorbathut	f3d: read the body runs of boxes, spheres, tori, coils and pipes
+4590	MERGED	zorbathut	f3d: state a motion link of revolute and slider joints as a coupling
+4589	MERGED	zorbathut	f3d: state the occurrence that a ground pin fixes
+4588	MERGED	zorbathut	f3d: read the remaining mesh features as mesh operations
+4587	MERGED	zorbathut	f3d: state the thread end, the hole edge, the revolve axis sense and the mirror join
+4586	MERGED	zorbathut	f3d: read the Extrude prologues with a colour block, a compact reference or a prefix flag
+4585	MERGED	zorbathut	f3d: name the operand groups that do not close
+4584	MERGED	raykholo	solidedge: read the material and the density of a part
+4583	MERGED	zorbathut	f3d: read the crease and corner lists of a Form cage
+4582	MERGED	zorbathut	f3d: name the tools of a Boundary Fill and leave its cells native
+4581	MERGED	zorbathut	f3d: state the removed faces of a Shell as unread when a group does not close
+4580	MERGED	raykholo	step: place a sphere under circle bounds on a circle's axis
+4579	OPEN	pcurve	f3d: keep decoding histories in parallel after a large one
+4578	MERGED	oursland	sldprt: read the circle, the wall and the section law of a sweep
+4577	MERGED	oursland	sldprt: read the face of another document that a plane is offset from
+4576	MERGED	zorbathut	f3d: keep a shown Extrude region that a lost hole ring does not name
+4575	MERGED	pcurve	Stop charging work limits for work that does not run
+4574	MERGED	oursland	sldprt: read the mesh that a mesh feature takes
+4573	MERGED	oursland	sldprt: read the starts and the surface extrudes that only the walk reaches
+4572	MERGED	oursland	sldprt: end an extrude at the body that its end names
+4571	MERGED	oursland	sldprt: read the operation of a combine
+4570	CLOSED	pcurve	ir,f3d: share NURBS payloads via Arc, splice slot repeats in place, and cut hashing/ID overhead
+4569	MERGED	oursland	sldprt: read the sketch lines that references name
+4568	MERGED	oursland	sldprt: read the reference faces of a chamfer whose edges share no face
+4567	OPEN	zorbathut	f3d: suppress the occurrences that a suppressed item creates
+4566	MERGED	zorbathut	f3d: state the corner type of a Thicken
+4565	MERGED	pcurve	catia: read more of parts and assemblies, and state precisely what stays unread
+4564	MERGED	zorbathut	f3d: take the direction of a to-object Extrude from its target
+4563	MERGED	zorbathut	f3d: resolve the source bodies of a body paste
+4562	MERGED	pcurve	f3d: read history states, sketch owners and recipe bodies from the stored tables
+4561	MERGED	raykholo	solidedge: read all the curves of a drawing view
+4560	MERGED	oursland	sldprt: take a component level that an earlier path wrote
+4559	MERGED	raykholo	freecad: end a pad at a datum plane, also one listed after it
+4558	MERGED	raykholo	inventor: read corner seams, unchanged corners and the other contour side
+4557	MERGED	JulienMaille	creo: read active length unit from the unit-system double heap
+4556	MERGED	raykholo	parasolid: solve blends that roll inside another bend or run out to a tip
+4555	MERGED	pcurve	f3d,asm: reduce peak memory in compacted decode, history stepping, and unit forks
+4554	MERGED	raykholo	parasolid: fit a blend surface over all the faces that lie on it
+4553	MERGED	pcurve	cadmpeg: give repeated functions and test fixtures one home
+4552	MERGED	oursland	sldprt: read the sense of an extrude's draft and of its offset from a face
+4551	MERGED	pcurve	f3d: read Combine, Pipe, circular-pattern, chamfer and sheet-metal controls from their stored forms
+4550	OPEN	raykholo	onshape: bind a part record without a name by the name of its instances
+4549	MERGED	raykholo	step: write an offset of a linear sweep as an offset surface
+4548	OPEN	TheApache142857	f3d: read version 3 of the ExternalDerived record
+4547	CLOSED	raykholo	solidedge: state each sketch arc with its start angle below its end angle
+4546	MERGED	raykholo	solidedge: count the copies of a smart pattern as its results
+4545	MERGED	oursland	sldprt: read the wall of a thin feature
+4544	MERGED	raykholo	sldprt: read the corners, size, and shape of a break corner
+4543	MERGED	raykholo	freecad: state Draft ortho and polar arrays as component patterns
+4542	MERGED	raykholo	creo: state the circle profile of a sweep table with retained sources
+4541	MERGED	raykholo	solidedge: read the bodies that an assembly embeds
+4540	OPEN	raykholo	onshape: read extrudes that end on a curved face
+4539	MERGED	oursland	sldprt: read the reference faces of a chamfer of several edges
+4538	MERGED	raykholo	solidedge: read spline edges and double-valued radii of rounds
+4537	MERGED	JulienMaille	creo: read assembly frame-slot literals and dict prefix
+4536	MERGED	raykholo	core: run one call without worker threads
+4535	MERGED	raykholo	inventor: bind sheet-metal pattern counts and bend lengths to their parameters
+4534	MERGED	raykholo	inventor: read split sketch tools, trim sides and counts
+4533	OPEN	TheApache142857	f3d: read feature scopes by the versions of their base types
+4532	MERGED	raykholo	measure: classify horn tori by their radii within tolerance
+4531	MERGED	oursland	sldprt: read a repeated dimension from the one that it shows again
+4530	MERGED	TheApache142857	f3d: read the Chamfer set lists of every version
+4529	MERGED	raykholo	freecad: place the witness of a picked edge or face by its location
+4528	MERGED	raykholo	solidedge: read a rectangular pattern of one row
+4527	MERGED	raykholo	solidedge: state the open faces of a thin wall
+4526	MERGED	raykholo	parasolid: emit the faces of a shell that carries attributes
+4525	OPEN	raykholo	onshape: keep every stated mate limit and name why the rest is not read
+4524	MERGED	raykholo	solidedge: state a sketch arc through angle zero with its start below its end
+4523	MERGED	raykholo	solidedge: read unit settings whose name fields are filled with NUL
+4522	OPEN	TheApache142857	f3d: report a held history state only where the stored state identities do not prove it
+4521	MERGED	raykholo	solidedge: settle the material side of open profiles
+4520	MERGED	pcurve	f3d: narrow F3Z member scans, parallelize pick walks, and compact validation loads
+4519	MERGED	raykholo	creo: state the angle of a one-sided partial revolve
+4518	MERGED	raykholo	solidedge: combine the profiles of one feature that depend on each other
+4517	MERGED	JulienMaille	creo: close solid bodies across shared carrier seams and quilt chains
+4516	MERGED	oursland	sldprt: read a zero count whose object the walk classes
+4515	MERGED	zorbathut	f3d: read legacy external placements with an ordinal prefix
+4514	MERGED	zorbathut	f3d: read version-3 Assemble scopes of a fixed span with their own grammar
+4513	MERGED	zorbathut	f3d: place a moved occurrence of a paste, derive or pattern at its component-path record
+4512	MERGED	pcurve	f3d: read sketch-curve base members by base-type version
+4511	MERGED	raykholo	freecad: state Draft arrays and mirrored parts as occurrences
+4510	MERGED	raykholo	solidedge: place pattern and mirror groups that name no carrier part
+4509	OPEN	TheApache142857	f3d: state the source document of a Derived Base Feature
+4508	MERGED	raykholo	solidedge: read circular patterns of older files
+4507	MERGED	raykholo	parasolid: keep the parameter curve of an edge that ends on a pole finite
+4506	MERGED	raykholo	solidedge: read construction curves and extruded surfaces
+4505	MERGED	raykholo	solidedge: read extrudes that end at two planes
+4504	MERGED	raykholo	solidedge: read construction partitions and occurrence names
+4503	MERGED	raykholo	parasolid: refine an intersection chart only onto points of both supports
+4502	MERGED	zorbathut	f3d: bind a joint record that is not next to its Assemble scope
+4501	MERGED	oursland	sldprt: read the bodies that a feature selects
+4500	MERGED	zorbathut	f3d: mark the superseded pose of a local occurrence in its native record
+4499	MERGED	zorbathut	f3d: read an Assemble operand path whose wrapper skips an index
+4498	MERGED	zorbathut	f3d: place external occurrences by the owner chain of their own path
+4497	MERGED	raykholo	solidedge: read the thickness and its side of a contour flange
+4495	MERGED	raykholo	Store every source record that a STEP or FreeCAD decode names
+4494	MERGED	raykholo	creo: read world coordinates with one sign in literal plane envelopes
+4493	MERGED	pcurve	usd: stream layer chunks during emission and speed up NURBS seed checks
+4492	MERGED	raykholo	solidedge: read the body records of older part owners
+4491	MERGED	raykholo	sldprt: state the inner side of a sheet-metal rule's bend radius
+4490	MERGED	zorbathut	f3d: charge a loss where no one item owns the scopes that consume a body
+4489	MERGED	raykholo	solidedge: state both sides of a two-sided hole
+4488	MERGED	zorbathut	f3d: keep the states of a design where a history stops at its last item
+4487	MERGED	pcurve	f3d: shrink stored-state Patch tables and compact 15 standalone-only source-backed arenas
+4486	MERGED	TheApache142857	f3d: state the Fixed relation of a fixed sketch arc or circle
+4485	MERGED	raykholo	solidedge: read the linked document and body roles of older parts
+4484	MERGED	raykholo	alibre: name the sketch curve that swept each side face
+4483	MERGED	raykholo	freecad: read construction geometry from the sketch mode flags
+4482	MERGED	raykholo	freecad: state a full-turn PolarPattern as a fit into the turn
+4481	MERGED	raykholo	solidedge: read every section of the feature navigator
+4480	MERGED	raykholo	solidedge: read revolved features of a full turn
+4479	MERGED	raykholo	creo: state the start of an extrude read from its cap planes
+4478	MERGED	tommrazek	f3d: state that a planar region-selection member with a secondary identity names the curve of that pair (DR-781)
+4477	MERGED	tommrazek	f3d: a feature scope belongs to the component whose body history it edits
+4476	MERGED	tommrazek	f3d: decode_full_native keeps every source-backed native arena
+4475	MERGED	tommrazek	f3d: bind untagged Extrude profile lanes to the faces of their feature
+4474	MERGED	tommrazek	f3d: read the earlier circular-pattern axis record as wrapper and seed-member lists
+4473	MERGED	raykholo	creo: read the face a shell removes from its entity table
+4472	MERGED	raykholo	sldprt: state the outline of a sketch text on a path
+4471	MERGED	TheApache142857	f3d: read the rows of every captured Position
+4470	MERGED	raykholo	creo: read a seam row whose face reference has a low-byte alias
+4469	MERGED	oursland	sldprt: read what the references of extrude ends and pattern axes name
+4468	MERGED	raykholo	inventor: read the sketch curves of an open surface extrusion
+4467	MERGED	raykholo	freecad: test the STEP export of a solid with a slit face in an inner shell
+4466	MERGED	raykholo	solidedge: read a mirror of the copies that an earlier mirror made
+4465	MERGED	raykholo	inventor: read the picked end face of an extrusion
+4464	MERGED	zorbathut	f3d: state an override of the bend radius that does not read
+4463	MERGED	raykholo	f3d: stop only the contradicted history's stored states
+4462	MERGED	raykholo	sldprt: read the stored position of more reference points
+4461	MERGED	raykholo	solidedge: read the curves of the second member table of a profile
+4460	MERGED	raykholo	solidedge: let the first listed member set the side of an open profile
+4459	MERGED	raykholo	parasolid: read an edge through the seam of a closed intersection chart
+4458	MERGED	pcurve	asm,f3d: add body/face resolvers, parallel NURBS pre-decode, and wave scheduling
+4457	MERGED	raykholo	onshape: keep the operation of a suppressed feature
+4456	MERGED	raykholo	solidedge: state a curve that several sketches list in each of them
+4455	MERGED	oursland	sldprt: name the face that an offset plane is offset from
+4454	CLOSED	pcurve	asm,f3d: add body/face resolvers, parallel NURBS pre-decode, and wave scheduling
+4453	MERGED	raykholo	sldprt: name the reason when a sketch line's endpoints stay unresolved
+4452	MERGED	raykholo	onshape: read sketch positions from the solved sketch
+4451	MERGED	zorbathut	f3d: read typed two-sided and symmetric distances with an opaque word
+4450	MERGED	pcurve	f3d: read the endpoint clauses of every Fillet and Chamfer edge recipe
+4449	MERGED	oursland	sldprt: read the face that an extrude starts at
+4448	MERGED	raykholo	core: never run a queued copy of a call the thread is already inside
+4447	MERGED	raykholo	freecad: index the current geometry once for all Body states
+4446	MERGED	zorbathut	f3d: test the taper sign of a through-all cut
+4445	MERGED	zorbathut	f3d: take the bodies that an Extrude consumes from its consumed-node run
+4444	MERGED	pcurve	perf(step,usd,write): compact emitters, speed up formatting, and stream payloads through PayloadSpool
+4443	MERGED	raykholo	f3d: resolve native sketch profile picks from stored caps
+4442	MERGED	zorbathut	f3d: validate the operands of a merged archive with the histories of their document
+4441	OPEN	TheApache142857	f3d: bind the appearance of a body whose presentation record names no browser node
+4440	MERGED	raykholo	onshape: keep the stated face of a flange on its edge
+4439	MERGED	raykholo	f3d: read the asset-manager reference of a body presentation
+4438	MERGED	raykholo	onshape: read mate limits and state why a part stays unresolved
+4437	MERGED	oursland	sldprt: read from the solid that a section follows a helix
+4436	MERGED	zorbathut	f3d: read the Mesh Reduce, Smooth, Reverse Normals and Remove features
+4435	MERGED	raykholo	inventor: read closed stored splines and a curve selected as a profile
+4434	MERGED	raykholo	inventor: name the feature that made a surface operand
+4433	MERGED	raykholo	inventor: read a redundant count word of a circular pattern
+4432	MERGED	raykholo	inventor: join shell faces through selectors of state 2
+4431	MERGED	raykholo	inventor: read variable-radius edge fillets
+4430	MERGED	raykholo	catia: read the profile sketch of a pad or pocket
+4429	MERGED	raykholo	inventor: retain the work geometry records of an assembly
+4428	MERGED	raykholo	inventor: read three more corner treatments as unchanged
+4427	MERGED	oursland	docs: state what the last feature of a SolidWorks tree stores of the rollback bar
+4426	MERGED	raykholo	inventor: read every source name of a generated-name record
+4425	MERGED	raykholo	onshape: read surface extrudes of sketch curves and splits by their sheets
+4424	MERGED	raykholo	f3d: bind OffsetFaces recipes through a complete boundary assignment
+4423	MERGED	raykholo	solidedge: read older dimension lengths and chains through construction objects
+4422	MERGED	raykholo	onshape: read the legacy symmetric extrude bound
+4421	MERGED	TheApache142857	f3d: state the frame of a Joint Origin at the component origin
+4420	MERGED	oursland	sldprt: take the section and the path of a sweep from the archive walk
+4419	MERGED	raykholo	f3d: classify sketch depth by the document linear tolerance
+4418	MERGED	raykholo	solidedge: read which design body each feature belongs to
+4417	MERGED	oursland	sldprt: state the operands of a modeled thread
+4416	MERGED	raykholo	ir: bound a freeform face's distance where its nearest point is too costly
+4415	MERGED	zorbathut	solidcraft: leave suppressed occurrences out of a generated design
+4414	MERGED	oursland	sldprt: keep the turn of a circular pattern and the rise of a helix
+4413	MERGED	zorbathut	f3d: suppress a derived component whose source placement run is empty
+4412	MERGED	raykholo	f3d, asm: apply the interval a tolerant coedge states on a straight pcurve
+4411	MERGED	oursland	sldprt: walk the feature stream by the version of the storage names
+4410	MERGED	zorbathut	f3d: read the states of a timeline item that makes several components
+4409	MERGED	raykholo	f3d: state only the file name of a stored path in messages
+4408	MERGED	raykholo	onshape: charge the OUTER hem placement as an assumption
+4407	MERGED	oursland	sldprt: name the edge that gives a linear pattern its direction
+4406	MERGED	raykholo	solidedge: read pattern profiles with inline members
+4405	MERGED	zorbathut	f3d: state the bodies of a mirrored component at its mirror item
+4404	MERGED	oursland	sldprt: settle an unread Boolean operation by the stored states
+4403	MERGED	JulienMaille	creo: transfer sampled intersections, fillet charts, and packed curve identifiers
+4402	MERGED	oursland	sldprt: state a face of another part at an end the compact scan reads
+4401	MERGED	raykholo	solidedge: state the side of open profiles with arcs and splines
+4400	MERGED	raykholo	freecad: a shape that does not read costs only that shape
+4399	MERGED	volcanonotorious	sldprt: read a sweep section after its header word
+4398	MERGED	volcanonotorious	sldprt: resolve the start of a variable fillet and a proven linear radius
+4397	MERGED	oursland	sldprt: read the values of repeated and companion-stream dimensions
+4396	OPEN	TheApache142857	f3d: do not report a Thread that its Hole states as an unprojected scope
+4395	MERGED	pcurve	perf(ir,measure,parasolid,sldprt): fast NURBS second partials, SIMD schema scan, and archive index
+4394	MERGED	JulienMaille	creo: keep strict vertex candidate gates, widen only the fixed-endpoint conflict gate
+4393	MERGED	raykholo	step: report unwritten inputs of a written surface at Info
+4392	MERGED	oursland	sldprt: read the reference face of a chamfer of one edge
+4391	MERGED	raykholo	f3d: bind body targets through stored identities
+4390	OPEN	raykholo	f3d: state no operand set that is not held, and identify held picks by slot
+4389	MERGED	zorbathut	f3d: read the override mask of a sheet-metal settings record in its version's place
+4388	MERGED	zorbathut	f3d: read the contour flange of current Fusion
+4387	MERGED	zorbathut	f3d: read a body's design links whatever the length of the Design id
+4386	MERGED	TheApache142857	f3d: state the faces that a Shell or Thicken tangent chain stores
+4385	MERGED	oursland	sldprt: read the evaluated number of a global variable
+4384	MERGED	pcurve	asm,f3d: bound standalone decode waves, share frozen carriers, and gate checkpoint warmup
+4383	MERGED	TheApache142857	f3d: read three more wall-slot forms of a Shell scope
+4381	MERGED	pcurve	core: carry a proven count into the allocator, and ban vec![v; n] in hardened modules
+4380	MERGED	JulienMaille	creo: admit curved planar regions, cylinder-cone carriers, and positional torus frames
+4377	MERGED	swth830	nx: admit more fast-load roster forms and report a contradicted child order
+4376	MERGED	zorbathut	ir: keep a validation's run marker to its own run
+4375	MERGED	zorbathut	f3d: read every hem form of current Fusion from one frame grammar
+4374	MERGED	zorbathut	f3d: read the object, the offset and the flip of a current edge flange
+4373	MERGED	oursland	sldprt: state a face of another part as a pick in its assembly
+4372	CLOSED	pcurve	asm,f3d: bound standalone decode waves, share frozen carriers, and gate checkpoint warmup
+4371	MERGED	raykholo	creo: state proven hole drilling directions
+4370	MERGED	pcurve	f3d: bind treatment edges by the endpoint clauses of their recipes
+4369	MERGED	TheApache142857	f3d: select the source of a projection by its solved results
+4368	OPEN	TheApache142857	f3d: state the parent of an angle plane about a sketch line and check midway planes
+4367	MERGED	raykholo	inventor: read the flat pattern as a sheet-metal operation
+4366	MERGED	raykholo	solidedge: read the short dimension forms of older parts
+4365	MERGED	raykholo	creo: prove feature activity from current body faces
+4364	MERGED	oursland	sldprt: take an extrusion's end from its walked end spec
+4363	MERGED	raykholo	inventor: test that a target list names every body or none
+4362	MERGED	raykholo	sldprt: name the defining sketch circle of a helix
+4361	MERGED	raykholo	onshape: read pattern directions that select a default plane
+4360	MERGED	TheApache142857	f3d: read seven more frame forms of a Component Insert scope
+4359	MERGED	pcurve	ir: give each codec a token for its own native namespace
+4358	MERGED	raykholo	onshape: keep each assignment of a reassigned variable
+4357	MERGED	pcurve	ir,parasolid,sldprt: fast NURBS evaluation, lean near-point, Hessian blend foot, and unified state memos
+4356	MERGED	raykholo	freecad: read edges on trimmed parabolas and hyperbolas
+4355	MERGED	raykholo	onshape: read ellipse carriers and plane-cylinder edge tangents
+4354	MERGED	pcurve	f3d: resolve kept body-tail slots and history-only fallback pairs
+4353	MERGED	raykholo	onshape: read construction planes as split tools
+4352	MERGED	TheApache142857	f3d: resolve the picked edges of a SurfaceExtend
+4351	OPEN	TheApache142857	f3d: give a body the presentation that its snapshot body map names
+4350	MERGED	TheApache142857	cadir: add the reversal of sheet bodies in place
+4349	MERGED	TheApache142857	f3d: name the component of bodies whose container has a roster owner
+4348	MERGED	TheApache142857	f3d: number the operands of a large face recipe once, in linear time
+4347	OPEN	TheApache142857	f3d: read the source reference of a fixed component occurrence
+4346	MERGED	TheApache142857	f3d: state the parameters of a joint origin that a joint uses as an operand
+4345	MERGED	TheApache142857	f3d: let a typed dimension frame replace a repeated relation
+4344	OPEN	TheApache142857	f3d: state a removed component occurrence as suppressed
+4343	MERGED	TheApache142857	f3d: read the part number and description of each component
+4342	MERGED	raykholo	inventor: read the eleven-property shell and the symmetric surface extrusion
+4341	MERGED	zorbathut	f3d: read both roles of a Hole's body group as its participant bodies
+4340	MERGED	raykholo	inventor: read attached plates and bends through their stored operands
+4339	MERGED	raykholo	inventor: accept an unchanged sheet corner with several attachments
+4338	MERGED	raykholo	inventor: read loft condition 1 on an inner section as free
+4337	MERGED	raykholo	solidedge: read the sketch profiles of older parts
+4336	MERGED	pcurve	f3d: resolve concentric arc, angular, midpoint, NURBS symmetry/offset, and spatial owner-role sketch relations
+4335	CLOSED	pcurve	asm, f3d: stream f3z member merges, compact before state projection, and parallelize history binds
+4334	MERGED	raykholo	sldprt: type template and classless flat patterns
+4333	MERGED	raykholo	onshape: keep the stored face boundaries of rollback states
+4332	MERGED	zorbathut	f3d: never state the target of a Combine as its tool
+4331	MERGED	raykholo	onshape: recognize an assembly bundle without Part Studios
+4330	MERGED	raykholo	onshape: project legacy sheet-metal forms with explicit assumptions
+4329	MERGED	zorbathut	f3d: name the component that owns a feature
+4328	MERGED	zorbathut	f3d: replace lost curves of a stored Extrude profile by the tracked curves
+4327	MERGED	raykholo	onshape: resolve axes and planes that a query names
+4326	MERGED	zorbathut	f3d: tell a rigid as-built joint from a rigid group in older joint records
+4325	MERGED	zorbathut	f3d: let the component-path record of the present chain overrule the operation table
+4324	MERGED	pcurve	sldprt: merge untouched LocalBodies entries alongside populated partitions
+4323	MERGED	pcurve	schema: check JSON Schema descriptions in Rust tests
+4322	MERGED	zorbathut	f3d: read wide parameter frames that set an uninterpreted flag byte
+4321	MERGED	zorbathut	f3d: compare the regions of an Extrude transition with the stored profile rings
+4320	MERGED	zorbathut	f3d: read the painted faces of older body records, and charge every face entry that is not read
+4319	MERGED	zorbathut	f3d: ignore component paths whose occurrence chain the design no longer has
+4318	MERGED	zorbathut	f3d: read the bend radius and the K factor of a sheet-metal rule from its record
+4317	MERGED	zorbathut	f3d: name the component that owns a joint
+4316	MERGED	pcurve	Decode and write large CAD files without repeated work
+4315	MERGED	pcurve	sldprt: follow DecodePolicy per-expand limit for native blocks
+4314	MERGED	pcurve	ir, parasolid: check static names at build time and forbid unreachable_pub
+4313	MERGED	pcurve	sldprt, inventor: state the sheet of a self-crossing torus
+4312	MERGED	oursland	sldprt: do not charge a session for the stored states it reads and drops
+4311	MERGED	raykholo	step: name the region of a region loss in a structured field
+4310	MERGED	zorbathut	f3d: read the full-length flag of a tapped Hole's Thread
+4309	MERGED	pcurve	measure,ir: support-aware canal scheduling and validate fast paths
+4308	MERGED	zorbathut	f3d: read the pose of a multi-reference operation table in the root component frame
+4307	MERGED	pcurve	parasolid: follow TRIMMED_CURVE basis chains in curve_sense
+4306	MERGED	JulienMaille	creo: admit curved planar faces, topology-bound cylinders, and plane constant scalars
+4305	MERGED	raykholo	catia: read object lists, storage references and schema selectors as stored
+4304	MERGED	raykholo	solidedge: state every edge of a round or chamfer selection
+4303	MERGED	zorbathut	f3d: take the Extrude profile face that faces the travel where two bodies meet
+4302	MERGED	raykholo	solidedge: read the direction of a sketch arc
+4300	MERGED	pcurve	f3d, asm: overlap stored-state segments, index revised slots, and bound archive waves
+4299	MERGED	pcurve	f3d: resolve verified offset work-plane parents and single-curve path planes
+4298	MERGED	raykholo	f3d: forward stored states across coordinate system items
+4297	MERGED	raykholo	onshape: keep the bodies of a derived part whose source is missing
+4296	MERGED	zorbathut	f3d: keep faces that a DeleteFace leaves out of its selection
+4295	MERGED	raykholo	onshape: do not read the zero beside an expression as a value
+4294	MERGED	zorbathut	f3d: read the area of an Extrude profile from its own stored rings
+4289	MERGED	zorbathut	f3d: stop reading the first pad byte of a short line tail as construction
+4288	MERGED	zorbathut	f3d: list leftover mesh records in a stable order
+4287	MERGED	oursland	sldprt: read long class tags of history objects and type late classes
+4286	MERGED	zorbathut	f3d: charge the assumed and the unstated parts of a joint motion
+4285	CLOSED	zorbathut	f3d: charge the second scan of an archive member to the decode
+4284	MERGED	zorbathut	f3d: end a moved body at the item that moves it
+4283	MERGED	pcurve	f3d: resolve occurrence-scoped sibling sketch derivations and large face recipes
+4282	MERGED	zorbathut	f3d: read entry kind 0 in typed profile loop records
+4281	MERGED	zorbathut	f3d: read the typed form of the compact pattern direction record
+4280	MERGED	zorbathut	f3d: read the Loft end conditions and the tangent-edge merge flag
+4279	MERGED	zorbathut	f3d: read a Hole that keeps its HoleDepth and ends on a whole body as Through All
+4278	MERGED	raykholo	inventor: name the feature that makes a body operand
+4277	MERGED	zorbathut	f3d: tell a rigid as-built joint from a rigid group
+4276	MERGED	zorbathut	f3d: read the connectors of a joint that its timeline item suppresses
+4275	MERGED	zorbathut	f3d: keep the consumed bodies of an archive member's root component
+4274	MERGED	zorbathut	f3d: take no body-edge witness for a pick of a sketch curve or a datum
+4273	MERGED	zorbathut	f3d: list the lines of a Fold in the order of their angles
+4272	MERGED	raykholo	solidedge: state the material side of an open extrusion profile
+4271	MERGED	raykholo	f3d: bind origin mirror planes without a unique history pair
+4270	MERGED	zorbathut	f3d: state whether a Canvas shows through bodies, and settle four stored readings
+4269	MERGED	oursland	sldprt: read the remaining archive forms of the feature walk
+4268	MERGED	pcurve	core,ir,cli: streamline parallel pretty-JSON dump and sidecar streaming
+4267	MERGED	raykholo	solidedge: state circles, arcs, planes and cylinders of picked edges and faces
+4266	MERGED	raykholo	solidedge: read the feature order of older parts from their predecessor references
+4265	MERGED	pcurve	f3d: stream history passes, bound archive projection waves, and cut cache thrash
+4264	MERGED	raykholo	sldprt: state no design feature for empty light and view folders and sensors
+4263	MERGED	raykholo	onshape: resolve the faces a shell removes
+4262	MERGED	raykholo	onshape: give every rollback vertex an owner
+4261	MERGED	raykholo	sldprt: state a sheet-metal rule's values once
+4260	MERGED	raykholo	solidedge: resolve the profile of a contour flange on a listed sketch
+4259	MERGED	TheApache142857	f3d: state the user parameters of a design with no body and no history
+4258	MERGED	raykholo	parasolid: place circles on a torus with a reversed parameter frame
+4257	MERGED	pcurve	f3d: resolve additional sketch derivation carriers and linearize face-recipe prefix scans
+4256	MERGED	raykholo	onshape: state the plane a mirror reflects about
+4255	MERGED	raykholo	catia: read object-graph owners, classes and keyed references from their stored tokens
+4254	MERGED	raykholo	f3d: resolve rigid-group members inside linked designs
+4253	MERGED	TheApache142857	f3d: read an aligned dimension between two points as their distance
+4252	MERGED	raykholo	sldprt: read the sheet-metal K-factor in SolidWorks 2027 files
+4251	MERGED	raykholo	sldprt: identify the owner of a color that the file leaves unnamed
+4250	MERGED	raykholo	f3d: read the unit text "No Units" as a dimensionless real
+4249	MERGED	raykholo	solidedge: state the only body as the target of joins, cuts and holes
+4248	MERGED	TheApache142857	f3d: read sketch dimension frames whose references are typed local references
+4247	MERGED	raykholo	onshape: accept a split tool that is a face of the input state
+4246	MERGED	zorbathut	f3d: show an occurrence appearance on the body instances inside it
+4245	MERGED	raykholo	f3d: start a hole on its sketch plane when its face is unproven
+4244	MERGED	pcurve	f3d: prove body component ownership from body-presentation container back-references
+4243	MERGED	zorbathut	f3d: read the state of a joint after the slots of its motion record
+4242	MERGED	zorbathut	f3d: state whether an occurrence is grounded to its parent
+4241	MERGED	zorbathut	f3d: read the frames of User Coordinate Systems and flipped Joint Origins
+4240	MERGED	zorbathut	f3d: state the taper of a cut
+4239	MERGED	raykholo	ir: state the sign of an extrude's start-face offset
+4238	MERGED	zorbathut	f3d: read the display flag and the opacity of a body
+4237	MERGED	zorbathut	f3d: read the appearance of a body from its own record and the colour of a painted face from its appearance
+4236	MERGED	raykholo	solidedge: state the result body of a part copy
+4235	MERGED	zorbathut	f3d: settle the reference side of a Chamfer set of one edge between planes
+4234	MERGED	zorbathut	f3d: transfer the current mesh bodies when other mesh records do not join
+4233	MERGED	zorbathut	f3d: end an Extrude and a Hole at the construction plane they name
+4232	CLOSED	pcurve	measure, ir: speed up NURBS evaluation, caching, and parallel validation
+4231	MERGED	zorbathut	f3d: read the orientation and the profile scaling of a guide-rail Sweep
+4230	MERGED	raykholo	inventor: state solid output for a partial loft from its feature label
+4229	MERGED	TheApache142857	f3d: read the construction state of a planar curve tail after two inline-typed point references
+4228	MERGED	zorbathut	f3d: read the older form of the rectangular-pattern payload
+4227	MERGED	raykholo	solidedge: type the base contour flange and name absent body storage
+4226	MERGED	zorbathut	f3d: keep a tool of another component off the only body of the target's history
+4225	MERGED	TheApache142857	f3d: read the omitted and referenced slot of a version-3 Assemble short closing tail
+4224	MERGED	pcurve	ci: keep the three newest crate saves
+4223	MERGED	TheApache142857	f3d: read a scope reference registered as point data as no construction-operand group
+4222	MERGED	zorbathut	f3d: give a derive operation of several scopes the state after its last scope
+4221	MERGED	zorbathut	f3d: take bodies that older and typed-reference scopes consume out of the current model
+4220	MERGED	zorbathut	f3d: select the face that a SurfaceDeleteFace deletes
+4219	MERGED	pcurve	f3d: resolve compact Split selections and open-boundary Loft edge recipes
+4218	MERGED	zorbathut	f3d: read the Loft centerline from its own reference
+4217	MERGED	zorbathut	f3d: read the stored measure of symmetric Extrudes in typed scopes
+4216	MERGED	pcurve	ci: keep actions: write away from the job that builds the crate saves
+4215	MERGED	oursland	sldprt: type weld beads, mold tools, lips, curves, meshes and thin revolves
+4214	MERGED	oursland	sldprt: give classless records their walked or declared class in the design
+4213	MERGED	oursland	sldprt: read repeated block instances and rounded block origins
+4212	MERGED	zorbathut	f3d: read the current Fillet sets of selected edges, their flip and their G2 flag
+4211	MERGED	zorbathut	measure: follow the foot point of a boundary curve that stands off its surface
+4210	MERGED	zorbathut	f3d: read every freedom of a joint from its six slots
+4209	MERGED	zorbathut	f3d: read the type, corners and direction of a ruled surface
+4208	MERGED	zorbathut	f3d: read the control word of a through-all Extrude side
+4207	MERGED	zorbathut	f3d: read the participant bodies of a Hole
+4206	MERGED	zorbathut	f3d: select a body operand by its design link before its face clauses
+4205	MERGED	pcurve	f3d,asm: fuse related history sweeps, index Patch rows densely, and step saved free edges incrementally
+4204	MERGED	pcurve	ci: stop recompiling unchanged crates for a Fusion or SolidWorks change
+4203	CLOSED	zorbathut	f3d: state each fold angle with its bend line
+4202	MERGED	pcurve	f3d: resolve history-only, multi-node, and Standard Combine body tails
+4201	MERGED	zorbathut	f3d: take a pattern's distance form from its payload, not its direction record
+4200	MERGED	raykholo	ir: report a blank source_entity_id as a warning
+4199	MERGED	pcurve	ir, parasolid: tighten fast NURBS bounds, adaptive foot jet, and closed-form analytic foot
+4198	MERGED	oursland	sldprt: type surface revolve, fill pattern, replace face and composite curve
+4197	MERGED	oursland	sldprt: read the object pointer that ends a plane by references
+4196	MERGED	TheApache142857	f3d: state the equal spacing of a one-sided full-turn circular pattern
+4195	MERGED	zorbathut	f3d: count the rolled-back scopes in the bodyless-design note
+4194	MERGED	zorbathut	f3d: read the bodies a CylinderPrimitive creates, consumes and targets
+4193	MERGED	oursland	sldprt: state a classless flat pattern by its classed siblings
+4192	MERGED	oursland	sldprt: read the second frame of an in-context box plane
+4191	MERGED	zorbathut	f3d: test the endpoint clauses of Fillet and Chamfer edge recipes
+4190	MERGED	zorbathut	f3d: state the consumed bodies of a Base Feature from the state after it
+4189	MERGED	zorbathut	f3d: read empty, localized and short-tail Base Feature envelopes
+4188	MERGED	oursland	sldprt: match the origin-at-six layout by its body folders
+4187	MERGED	JulienMaille	creo: read bounded rotation envelopes in the rotation lane and follow entity references
+4186	MERGED	zorbathut	f3d: stop reading a Mirror's evaluation duration as its stitch tolerance
+4185	MERGED	raykholo	ir: keep parallel validation from waiting for itself
+4184	MERGED	oursland	sldprt: state a saved body as a linked stored copy
+4183	MERGED	pcurve	corpus: allow cadmpeg/corpus citations and enforce corpus/ size budget
+4182	MERGED	oursland	sldprt: state imports by class, not by type token
+4181	OPEN	zorbathut	f3d: state the occurrence poses of the states between timeline items
+4180	MERGED	zorbathut	f3d: read version-4 operation tables with a cross-segment reference and skip empty ones
+4179	MERGED	pcurve	ci: test a one-codec change on two runners
+4178	MERGED	zorbathut	f3d: check the group order of each generic-tag attribute on its own
+4177	CLOSED	zorbathut	f3d: read the frame of a flipped Joint Origin
+4176	CLOSED	zorbathut	f3d: read the state of every joint from its motion record
+4175	MERGED	zorbathut	f3d: read the rollback and suppression of every timeline item
+4174	CLOSED	zorbathut	f3d: read through-all Extrude extents saved by current Fusion versions
+4173	MERGED	zorbathut	f3d: take a tessellated solid out of the current model
+4172	CLOSED	zorbathut	f3d: read User Coordinate Systems as datum frames
+4171	CLOSED	zorbathut	f3d: state a construction-plane extent with its offset as a plane
+4170	MERGED	pcurve	sldprt: compare each field of a written part once
+4169	MERGED	zorbathut	f3d: read the triangle mesh of a Mesh scope from its Design stream
+4168	CLOSED	zorbathut	f3d: read the orientation and profile scaling of a guide-rail Sweep
+4167	MERGED	zorbathut	f3d: read a mesh Remesh by density and name mesh and path-pattern controls
+4166	CLOSED	zorbathut	f3d: settle the reference face of a sided Chamfer set
+4165	MERGED	zorbathut	f3d: settle Extrude offsets from inclined and turned faces and two-sided tapers
+4164	CLOSED	zorbathut	f3d: read every hem form of current Fusion
+4163	MERGED	pcurve	f3d: resolve driven, offset-covered, and owner-role sketch relations
+4162	CLOSED	zorbathut	f3d: read the object and the flip of a current edge flange
+4161	CLOSED	zorbathut	f3d: read the bend radius and K factor of a sheet-metal rule
+4160	CLOSED	zorbathut	f3d: keep the current mesh bodies of a design with mesh operations
+4159	CLOSED	zorbathut	f3d: keep a body's appearance when one of its faces is painted
+4158	MERGED	JulienMaille	creo: admit angular pcurves at stored sample precision and read inline cone ea frames
+4157	MERGED	raykholo	onshape: recover sketch boundaries from line arrangements
+4156	MERGED	zorbathut	f3d: read ConvertToSheetMetal as a thin-solid conversion
+4155	CLOSED	zorbathut	f3d: read every freedom of a joint from its six slots
+4154	CLOSED	zorbathut	f3d: read every law of a current Fillet set, its flip and its G2 flag
+4153	CLOSED	zorbathut	f3d: read the type, corners and direction of a ruled surface
+4152	MERGED	zorbathut	f3d: read the curve list and open wall-control bytes of Rib and Web scopes
+4151	MERGED	zorbathut	f3d: admit the opaque distance word in every one-sided distance Extrude form
+4150	MERGED	pcurve	f3d: resolve direct sketch and whole-body derivation sources
+4148	MERGED	pcurve	ir, measure: tighten fast NURBS layout, exact fallback, and check scaling
+4147	CLOSED	zorbathut	f3d: bind compact profile-loop selections of an Extrude to Sketch regions
+4146	MERGED	zorbathut	measure: measure the bodies of a resolved history state
+4145	MERGED	zorbathut	f3d: read board component occurrences with library keys and text attributes
+4144	MERGED	zorbathut	f3d: read operation 2 of the 578- and 582-byte Coil forms as cut
+4143	MERGED	pcurve	f3d: share historical topology via CoW, bound checkpoints, and use incremental reachability
+4142	MERGED	JulienMaille	creo: read angular-stream 41 literals as negative and admit 28 directions
+4141	MERGED	pcurve	f3d: resolve more sketch derivation recipe sources in entering states
+4140	MERGED	TheApache142857	f3d: read typed legacy parameter records
+4139	CLOSED	pcurve	perf(ir,parasolid,sldprt,measure): parallelize support checks, deduplicate lane admission, extend power eval to degree 5
+4137	MERGED	pcurve	f3d: resolve sketch derivation recipe sources in entering states
+4136	MERGED	JulienMaille	creo: resolve complementary semicircle ranges in circular loops
+4135	MERGED	JulienMaille	creo: read standard named cone prototypes and bounded round cylinders
+4134	MERGED	JulienMaille	creo: admit f2-marked curve terminators and recover split rows
+4133	MERGED	pcurve	f3d: cache planar arrangements, defer envelope replay, and index body producers
+4132	MERGED	pcurve	f3d: resolve cross-body rectangular pattern direction edge operands
+4131	MERGED	pcurve	f3d: decode Hole and R-Pattern edge recipes and R-Pattern face seeds
+4130	MERGED	oursland	sldprt: state a classless tab as a base flange of its source kind
+4129	MERGED	pcurve	perf: reuse codec parsing and geometry indexes across CAD reads, writes and tests
+4128	MERGED	oursland	cadir: add weldment and body-export timeline markers
+4127	MERGED	TheApache142857	f3d: admit an empty reference table of a BoundaryFill path member
+4126	MERGED	pcurve	f3d: resolve verified datum vertices, origin-plane inputs, and WorkPlane edge delta
+4125	MERGED	oursland	sldprt: state unsettled sheet-metal records by their source kind
+4124	MERGED	pcurve	f3d: keep peeled partial-group edge slots and skip absent primary-side contexts
+4123	MERGED	TheApache142857	f3d: let an unclosed construction group stand for a missing group in three operand checks
+4122	MERGED	pcurve	perf(f3d,ir): compact source-image-backed native arenas and share retained bytes
+4121	MERGED	pcurve	f3d: resolve bounded-face recipes by complete assignment and mixed edge nodes
+4119	MERGED	pcurve	f3d: anchor whole-body reference-tail picks to entering state and order
+4118	MERGED	oursland	sldprt: state a structural member as a sweep
+4117	MERGED	pcurve	f3d: content-qualify colliding historical native records in state walk
+4116	MERGED	zorbathut	f3d: read the CylinderPrimitive scope forms that stay unresolved
+4115	MERGED	oursland	sldprt: state a mirrored part as a linked stored copy
+4114	MERGED	oursland	sldprt: type boundary, modeled-thread and import features
+4113	MERGED	pcurve	f3d: forward stored states across non-stateless inert timeline items
+4112	MERGED	pcurve	f3d: slim unit decodes, optimize identity rewrites, and parallelize step planning
+4111	MERGED	JulienMaille	creo: read unit and lattice named radius scalars, tolerate axis roundoff
+4110	MERGED	oursland	sldprt: read sheet-metal and derived-part folders as tree folders
+4109	MERGED	oursland	sldprt: type unfolds and folds from their stored bend identities
+4108	MERGED	raykholo	f3d: resolve profile regions through planar arrangements
+4107	MERGED	oursland	sldprt: type an intersect as a split by tools
+4106	MERGED	oursland	sldprt: state every import of a part with several imports
+4105	MERGED	pcurve	f3d: keep history subtype definition edits local with a source table
+4104	MERGED	pcurve	perf(ir,measure): densify topology and resolved validation graphs and accelerate curve inversion
+4103	MERGED	raykholo	onshape: name rollback records by their Onshape ids and bound vertex-less edges
+4102	MERGED	swth830	nx: read the placement trailer indices as compact indices
+4101	MERGED	pcurve	f3d: admit uncovered inert subtype references on the incremental history path
+4100	MERGED	swth830	nx: repeat the third byte through a four-byte placement atom
+4099	MERGED	JulienMaille	creo: read section full-width scalars in two-chart streams
+4098	MERGED	pcurve	f3d: cache history headers, fuse cap checks, and speed up binding and walks
+4097	MERGED	raykholo	f3d: report changed-reference candidates for unresolved edge picks
+4096	MERGED	pcurve	f3d: read inline-GUID control-frame lines and split closed NURBS loops
+4095	OPEN	JulienMaille	creo: admit compact matrix-column plane frames with constant origins
+4094	MERGED	pcurve	f3d: decode spare-capacity NURBS, typed two-ref runs, and wrapped ellipses
+4093	MERGED	raykholo	onshape: keep face sketches with stored planes when producers are unresolved
+4092	CLOSED	pcurve	Parallelize large ASM units and tighten F3D history scheduling
+4091	MERGED	pcurve	f3d: resolve own-component origins and restate resolved split tools
+4090	MERGED	oursland	sldprt: read a mirrored part's bends and a mark record's counted close
+4089	MERGED	JulienMaille	creo: read literal 04 in plane envelope scalar lanes
+4088	MERGED	pcurve	f3d: recover roundoff touches, angle-zero circle pieces, wrapped overlaps, and multi-ring twin-circle pi cancellations
+4087	MERGED	oursland	sldprt: read a loft's body list head and a plane's bare in-context face
+4086	MERGED	pcurve	creo: move analytic pcurves unit tests into external modules
+4085	MERGED	pcurve	perf(ir,step,usd): stream sidecar base64, widen spool/hash batches, and parallelize export paths
+4084	MERGED	oursland	sldprt: read in-context axis references and points placed by two references
+4083	MERGED	oursland	sldprt: read in-context cylinder and face references with values before the box
+4082	MERGED	oursland	sldprt: read a sketch group on a face and late dimension unit words
+4081	MERGED	raykholo	f3d: resolve partial side recipes through input loop adjacency
+4080	MERGED	pcurve	perf: reduce repeated parsing, lookups and allocations across CAD codecs
+4079	MERGED	pcurve	query: add --arena/--all, fix bare arena resolution, and clean up errors
+4078	MERGED	pcurve	core: erase worker closures across WorkerPool::join and fan_out
+4077	MERGED	pcurve	fix: resolve audit follow-up bugs and citation mismatches
+4076	MERGED	oursland	sldprt: read a Convert to Sheet Metal's bend elements as objects
+4075	MERGED	JulienMaille	creo: approximate general cylinder-cylinder intersection carriers
+4074	MERGED	pcurve	step: inject test pole budget in parallel approximation tests
+4073	MERGED	pcurve	test(asm): reuse RecordTableView in linear-time topology tests
+4072	MERGED	pcurve	ci: unify FreeCAD interop build and guard rustc memory
+4071	MERGED	pcurve	f3d: share LiveState bitsets copy-on-write and index slots
+4070	MERGED	JulienMaille	creo: transfer sampled two-chart conics from surface intersections
+4069	MERGED	JulienMaille	creo: retain one-sided angular two-chart endpoints with one stored face
+4068	MERGED	pcurve	ci: share stable rust-cache read-only in freecad-interop
+4067	MERGED	pcurve	ci: narrow scoping triggers and run fuzz crate tests nightly
+4066	MERGED	pcurve	f3d: prove three-member and work-plane offset parents
+4065	MERGED	pcurve	docs: audit format open items
+4064	MERGED	pcurve	docs: remove stray root ISSUE.md
+4063	MERGED	pcurve	scripts: disable gpgsign in release test git helpers
+4062	MERGED	pcurve	preflight: skip crate-local test files and support --rev for goldens and clean HEAD
+4061	MERGED	oursland	sldprt: read a sheet-metal configuration's fold, mark, profile, pattern and block forms
+4060	MERGED	pcurve	perf(f3d): defer history stream inflation, trim peak retention, and parallelize design/f3z paths
+4059	MERGED	JulienMaille	creo: admit planar circular arc and DICT two-chart pcurves
+4058	MERGED	pcurve	f3d: resolve primary-side changed-ref edge groups, peeled member order, and fallback slots
+4057	MERGED	oursland	sldprt: read an unfold without a mark record and sheet-metal tails at the stream end
+4056	MERGED	pcurve	measure: batch isoline quadrature, GK7 rational flux, curve speedups, and detailed reuse
+4055	MERGED	oursland	sldprt: read a direction specification reference's face plane
+4054	MERGED	oursland	sldprt: end a framed block at the next named feature after its objects
+4053	MERGED	JulienMaille	creo: retain legacy-compatible angular two-chart endpoints
+4052	MERGED	pcurve	perf(cli,ir,f3d,asm,core): stream CADIR stdout dumps and bound nested cold decodes
+4051	MERGED	pcurve	f3d: resolve two-sided primary-side edge recipes and changed-ref pair fallbacks
+4050	MERGED	pcurve	perf(sldprt,parasolid): lift state replay concurrency caps, skip unused arenas in sketch leave-out, and wait on stretch fits
+4049	MERGED	oursland	sldprt: read an angle plane's flag byte, a six-zero entity end and an extrusion's last face
+4048	MERGED	raykholo	f3d: read a counted Shell prefix byte of 1
+4047	MERGED	raykholo	cadmpeg scrub: blank SolidWorks XML property strings in a copy
+4046	MERGED	JulienMaille	creo: read angular plane envelopes and rotation-cylinder suffix literals
+4045	MERGED	pcurve	perf(f3d): compact edge samples, share NURBS surfaces, and window tail diffs
+4044	MERGED	raykholo	f3d: keep the evaluations of items inside a history gap
+4043	MERGED	raykholo	onshape: emit Part Studio rollback evaluations
+4042	MERGED	pcurve	Move panic, unreachable, and json! checks to Clippy
+4041	MERGED	pcurve	perf(core): bound WorkerPool helper permits and skip idle watchdog wakeups
+4040	MERGED	raykholo	f3d: keep the source record on an unscoped Sketch owner
+4039	MERGED	oursland	sldprt: read a body mirror's face list after its mark record
+4038	MERGED	oursland	sldprt: read short reference trailers and a mark record's word GUID form
+4037	MERGED	oursland	sldprt: read a mitered flange, its sketch bend and a cut list's material folder
+4036	MERGED	oursland	sldprt: read framed-block point and arc references and profile identifier ends
+4035	MERGED	JulienMaille	creo: group admitted body components and keep counted two-chart legacy precedence
+4034	MERGED	pcurve	perf(parasolid,sldprt): reuse indexes in chart refinement and isolate check budgets
+4033	MERGED	oursland	sldprt: read a 3D sketch record of a cylinder face
+4032	MERGED	raykholo	onshape: read snapshot sketch planes in metres and as matrices
+4031	MERGED	oursland	sldprt: read a contour chooser's small word in place of its hop lists
+4030	MERGED	pcurve	perf(measure): add guarded NURBS pcurve/curve span-power and batched sampling
+4029	MERGED	oursland	sldprt: read a sheet-metal sketched bend and the bend it makes
+4028	MERGED	oursland	sldprt: read ink markup images, detail folder authors and picture tail words
+4027	MERGED	pcurve	f3d: resolve coincident counted members and twin-circle pi cancellations in loop unions
+4026	MERGED	oursland	sldprt: read a mirror stock's further bodies and identifier list
+4025	MERGED	oursland	sldprt: read in-context plane tails and face copies with class-tag bytes
+4024	MERGED	pcurve	perf(ir,step,usd): parallelize IR validation/spooling and STEP/USD export
+4023	MERGED	pcurve	ci: prevent disk and memory exhaustion in fuzz smoke
+4022	MERGED	oursland	sldprt: read a patterned revolve's box body selectors and GUID head
+4021	MERGED	pcurve	inventor: read more of parts and assemblies, and state precisely what stays unread
+4020	MERGED	raykholo	cadmpeg scrub: remove SolidWorks summary and custom property values from a copy
+4019	MERGED	pcurve	core: preserve pool idle deadline and poll worker exit in tests
+4018	MERGED	oursland	sldprt: read three words in place of a handle block's -12345 run
+4017	MERGED	raykholo	onshape: decode planar body faces as extrude profiles
+4016	MERGED	oursland	sldprt: read a Hole Wizard instance list's flag after either list word
+4015	MERGED	raykholo	sldprt: body sheet-metal records that restate their template become ApplyRule
+4014	MERGED	JulienMaille	creo: read angular rotation frames and counted pcurve scalar lanes
+4013	MERGED	oursland	sldprt: read circular body patterns with roster words and no axis u16
+4012	MERGED	oursland	sldprt: read the point that can end a thread feature's stream
+4011	MERGED	raykholo	step: omit a face whose seam loop encloses no area
+4010	MERGED	oursland	sldprt: count no map index in cut-list word leads; read a chooser's u32 1
+4009	MERGED	oursland	sldprt: read base bodies that write zero bytes for their mark record
+4008	MERGED	oursland	sldprt: read unnamed temporary axes that end with two halves
+4007	MERGED	oursland	sldprt: read converted faces and their plane records in 3D sketches
+4006	MERGED	oursland	sldprt: read chamfer word leads, display groups and short end blocks
+4005	MERGED	oursland	sldprt: read derived and mirrored parts' source references
+4004	MERGED	pcurve	Speed up static verification gates, fmt check, and dev/test builds
+4003	MERGED	raykholo	onshape: read the snapshot created-by map from featureCreations
+4002	MERGED	oursland	sldprt: end a converted solid's bends at their block trailer
+4001	MERGED	oursland	sldprt: end a base body whose block reaches its stream end
+4000	MERGED	oursland	sldprt: end a relation dimension's sketch at the dimension's words
+3999	MERGED	JulienMaille	creo: keep prototype field bytes out of surface row candidates
+3998	MERGED	oursland	sldprt: read 3D sketch dimension tails and second directions
+3997	MERGED	oursland	sldprt: end a relation dimension's sketch before its fields
+3996	MERGED	raykholo	onshape: read a helix on a cylindrical face, the plane at its end and the helical sweep
+3995	MERGED	oursland	sldprt: read save-bodies features
+3994	MERGED	raykholo	onshape: close a region boundary that lists whole lines by a walk
+3992	MERGED	pcurve	f3d: resolve SurfacePatch, DeleteFace, body-recipe, and edge-identity picks
+3991	MERGED	JulienMaille	creo: accept extended compact linkage links on curve rows
+3990	MERGED	oursland	sldprt: read line-to-plane distances
+3989	MERGED	oursland	sldprt: read one-entity reference dimensions
+3987	MERGED	oursland	sldprt: read unit components that open with u16 4
+3986	MERGED	raykholo	onshape: read empty-scope part patterns, cylinder-face axes, Boolean tags and default fillet sections
+3985	MERGED	raykholo	onshape: keep a feature with a malformed boolean scope native
+3984	MERGED	oursland	sldprt: read a feature's radius object
+3983	MERGED	oursland	sldprt: read sheet-metal fold and unfold features
+3982	MERGED	oursland	sldprt: read one-point reference point data
+3981	MERGED	raykholo	sldprt: read a cut-list item and its quantity as tree nodes
+3980	MERGED	raykholo	sldprt: bind the flat-pattern sketches that the stream writes once per state
+3979	MERGED	oursland	sldprt: accept byte 1 before a feature block tail's ff ff 00 00
+3978	MERGED	raykholo	creo: read counterbore ends past the shoulder circle and drilled holes from their carriers
+3977	MERGED	oursland	sldprt: read in-context sketch handle points and plane tails with a component
+3976	MERGED	raykholo	onshape: sample ellipse rollback edges
+3975	MERGED	oursland	sldprt: walk an intersect feature, its punch and sculpt edge hops and its second box form
+3974	MERGED	raykholo	inventor: read a contour attachment record that has no extension reference
+3973	MERGED	oursland	sldprt: take an extrusion's profile regions from its side faces where no cap shows them
+3972	MERGED	raykholo	creo: test the sampled sweep circle, envelope replay and legacy spline loss codes
+3971	MERGED	raykholo	inventor: pair a save-version 20 plate with a bend that stores no control state
+3970	MERGED	raykholo	onshape: read region selections that repeat an id or store none, and a conic listed by one vertex
+3969	MERGED	raykholo	inventor: read the trailer of a flagged external reference
+3968	MERGED	oursland	sldprt: read the display objects and end block after a circular pattern's temporary axis
+3967	MERGED	raykholo	creo: state that a section without a placement record has no model transform
+3966	MERGED	raykholo	creo: record why a two-parent generated datum selects no support plane
+3965	MERGED	raykholo	creo: record the open question for sections with no orientation reference
+3964	MERGED	raykholo	creo: record that round and chamfer edge rosters omit the replaced edge
+3963	MERGED	raykholo	onshape: read a region query that lists one whole source-loop edge
+3962	MERGED	raykholo	creo: record the open item for a protrusion that has only an operation state
+3961	MERGED	raykholo	creo: sharpen DE-49 with the stored flange height, relief and width fields
+3960	MERGED	oursland	sldprt: read a component frame record whose rotated second frame translates in plane
+3959	MERGED	raykholo	creo: test every loss code against synthetic input
+3958	MERGED	oursland	sldprt: bind configuration-lane sketch runs past the aliases that own none
+3957	MERGED	raykholo	f3d: start a sketch-placed Hole on the plane of the Sketch its face selection names
+3956	MERGED	oursland	sldprt: end a Hole Wizard record at a pitch after twenty zero bytes or at the stream end
+3955	MERGED	oursland	sldprt: take a circular pattern's axis from its stored copies
+3954	MERGED	pcurve	sldprt: set origin to None in typed::tests::empty_sketch
+3953	MERGED	raykholo	f3d: evaluate timeline items that create or move occurrences and store no history state
+3952	MERGED	raykholo	freecad: bind appearance of state shapes in their state
+3951	MERGED	JulienMaille	creo: reject overlapping replay arrays instead of panicking
+3950	MERGED	JulienMaille	creo: read saved assembly rows without tha_ref or element repeat
+3949	MERGED	oursland	sldprt: take an extrusion's profile regions from its caps in its own stored state
+3948	MERGED	app/dependabot	build(deps): bump the github-actions group with 2 updates
+3947	MERGED	raykholo	onshape: read whole-sketch region queries over tied source loops
+3946	MERGED	raykholo	onshape: read hole rows that omit the hand, thread flags or drill point
+3945	MERGED	TheApache142857	f3d: place the counted path wrapper of a version-3 Assemble path after its last path record
+3944	MERGED	pcurve	sldprt: read more of the archive walk, holes, sketches and appearance, and state precisely what stays unread
+3943	MERGED	oursland	sldprt: read an extrusion's end spec past the profile sketch its block holds
+3942	CLOSED	oursland	sldprt: read sketch spline records
+3941	MERGED	raykholo	f3d: read the wide parameter trailer for discriminator 2
+3940	MERGED	raykholo	f3d: state the history states above the last item of a scope without a loss
+3939	MERGED	raykholo	alibre: build each annotation stream handle once per decode
+3937	CLOSED	TheApache142857	f3d: read the attribute state after a last pattern of bodies
+3936	MERGED	TheApache142857	f3d: read the display length unit at the registered AssetSettings record and name its assumptions
+3935	MERGED	zorbathut	f3d: state the point a planar sketch's coordinates start from
+3934	MERGED	oursland	sldprt: a reused sketch with no profile of its own repeats its base sketch
+3933	MERGED	raykholo	onshape: accept Boolean scopes that name several bodies
+3932	MERGED	oursland	sldprt: take an extrusion's profile from the profile feature its block holds
+3931	MERGED	oursland	sldprt: read Hole Wizard records that hold cosmetic threads
+3930	MERGED	TheApache142857	f3d: count a feature incomplete only while a resolved pick still leaves a native operand
+3929	MERGED	TheApache142857	f3d: read a body map by ordinals when its key reading names a body twice
+3928	MERGED	oursland	sldprt: end a line axis whose temporary axis reference holds the axis
+3927	MERGED	oursland	sldprt: place a sketch on the user plane it follows
+3926	MERGED	oursland	sldprt: take a revolve's unstored axis from the solid's surfaces of revolution
+3925	MERGED	raykholo	f3d: state the Thread flank angle and narrow thread-detail-native
+3924	MERGED	TheApache142857	f3d: admit the short closing tail of a version-3 Assemble scope
+3923	MERGED	oursland	sldprt: read sketches on a reversed principal plane in their own frame
+3922	MERGED	oursland	sldprt: bind configuration-object sketch runs beside the main lanes' sketches
+3921	MERGED	raykholo	onshape: read plain-text region, sketch entity and built-in plane queries
+3920	MERGED	raykholo	inventor: read the body that a new-body extrusion generates
+3919	MERGED	raykholo	f3d: read the Optimized Compute option of a rectangular pattern as Adjust
+3918	MERGED	raykholo	onshape: resolve dummyQuery plane sketches and face-offset planes
+3917	MERGED	raykholo	onshape: read trimming vertices of three curves, partial region boundaries and long dotted query strings
+3916	MERGED	oursland	sldprt: read a depth dimension's travel after a seventeen-byte zero run
+3915	MERGED	oursland	sldprt: require a parameter's scalar header in the relation manager's settings
+3914	MERGED	raykholo	solidedge: move the feature timeline integration tests into a submodule
+3913	MERGED	raykholo	docs(f3d): record the Loft face recipes that bind no tag (DR-3813)
+3912	MERGED	raykholo	f3d: lower NewComponent items whose group has a flagged prefix or a 58-byte step
+3911	MERGED	raykholo	onshape: decode holes whose standard comes from another lookup row
+3910	MERGED	raykholo	f3d: bind a Hole placement face when its candidates miss the input state
+3909	MERGED	raykholo	f3d: attribute intermediate body states to the feature interval that holds them
+3908	MERGED	raykholo	solidedge: read part copies, listed profiles and sketch splines
+3907	MERGED	raykholo	f3d: read a compact angle work plane with no parent-plane selection
+3906	MERGED	raykholo	solidedge: read fast mirrors, full-turn revolves and construction offsets
+3905	MERGED	raykholo	solidedge: read blend, offset and spun surfaces
+3904	MERGED	raykholo	solidedge: read hole, key point and limiting plane extents
+3903	MERGED	raykholo	f3d: bind WorkPlane and WorkAxis recipe inputs through entering states
+3902	CLOSED	raykholo	solidedge: read extrusions with several profiles and user reference planes
+3901	MERGED	raykholo	solidedge: read the notes and balloons of a drawing sheet
+3900	MERGED	raykholo	solidedge: read the free edges and vertices of a shell
+3899	MERGED	raykholo	solidedge: state the sheet of a self-crossing torus
+3898	MERGED	raykholo	solidedge: read extended feature navigator tails
+3897	MERGED	raykholo	solidedge: report unread legacy feature storage
+3896	MERGED	raykholo	solidedge: place edges along the sense of the basis curve
+3895	MERGED	raykholo	f3d: bind Combine selectors through the history of their source creator
+3894	MERGED	raykholo	solidedge: keep a body whose intersection curve names an unused surface
+3893	MERGED	raykholo	f3d: read a Coil support selection that names an origin plane
+3892	MERGED	raykholo	f3d: take the folder that holds Manifest.dat when a base has two folders
+3891	MERGED	TheApache142857	f3d: read the null locus of a dimension frame at the registered AssetSettings record
+3890	CLOSED	oursland	sldprt: read a Hole Wizard record whose trailing zeros hold its u32 1
+3889	MERGED	raykholo	f3d: state the tessellation selector and operands of a MeshTessellate
+3888	MERGED	oursland	sldprt: read an extended visual-properties block that ends after its five strings
+3887	MERGED	oursland	sldprt: read an up-to-vertex end whose unused second code repeats the first
+3886	MERGED	oursland	sldprt: walk a circular pattern whose axis is a temporary axis
+3885	MERGED	oursland	sldprt: read a cut-class extrusion of form code 11 as a cut
+3884	CLOSED	oursland	sldprt: keep every persistent id of a merged face
+3883	MERGED	oursland	sldprt: bound a hop's class by its words and pair tags that join one class
+3882	MERGED	raykholo	alibre: do not report empty auxiliary streams as undecoded
+3881	MERGED	raykholo	alibre: admit ACIS save format 33 on the Alibre host
+3880	MERGED	raykholo	alibre: report mate fields only when they differ from their class
+3879	MERGED	raykholo	alibre: take the product kind of a part from its document profile
+3877	MERGED	pcurve	release: finish every release without anyone watching it
+3876	MERGED	raykholo	alibre: report entity base integers only when they differ from the constants
+3875	MERGED	pcurve	Forbid unsafe_code across workspace and fuzz crate
+3874	MERGED	jamincollins	perf(fcstd): retire replaced object appearances in one pass
+3873	CLOSED	oursland	sldprt: read a face sketch plane whose record opens with a class reference
+3872	MERGED	oursland	sldprt: read an extrusion up to a sketch point by its stored vertex
+3871	MERGED	oursland	sldprt: read a position reference to a hole's profile as its profile
+3870	CLOSED	raykholo	onshape: read the created-by map of a snapshot under its other name
+3869	MERGED	raykholo	Keep the present shapes when a FreeCAD document's .brp file is missing
+3868	MERGED	raykholo	alibre: keep linear dimension placements on their parameters
+3867	MERGED	pcurve	release: build each target with two cargo jobs
+3866	MERGED	raykholo	creo: bind saved-section distance references
+3865	MERGED	raykholo	onshape: bind fetched parts with unpadded configurations and matching microversions
+3863	MERGED	raykholo	creo: state what unplaced datum records do not settle
+3862	MERGED	raykholo	creo: read complete section order tables
+3861	MERGED	pcurve	release: create the GitHub Release without naming the tag commit
+3860	MERGED	raykholo	onshape: name unresolved linear pattern seeds and directions
+3859	MERGED	raykholo	f3d: read version-3 Align and partial form-2 Move transforms
+3858	MERGED	raykholo	asm: decode the revision-0 variable blend surface
+3856	MERGED	raykholo	f3d: place a rigid-group member in the frame that the other members share
+3855	MERGED	raykholo	alibre: state the component tolerance on an assembly
+3854	MERGED	raykholo	freecad: keep the tool payload of a new-body helix or pipe native
+3853	MERGED	raykholo	sldprt: transfer blend boundary curves that emitted geometry uses
+3852	MERGED	raykholo	inventor: select history result bodies through stored result links
+3851	MERGED	raykholo	onshape: resolve bundles longer than the detection prefix from their central directory
+3850	MERGED	raykholo	sldprt: name Hole Wizard input bodies from the feature scope
+3849	MERGED	oursland	physics: state capsule, sphere, and box colliders in CADIR and USD
+3848	MERGED	pcurve	perf(measure,ir,parasolid,sldprt): optimize scheduling, evaluation, caching, and JSON serialization
+3847	MERGED	pcurve	perf(asm,f3d): make stored-state stream decoding and patching incremental
+3846	MERGED	pcurve	docs(alibre): use declared Note field in ALB-09 open item
+3845	MERGED	oursland	usd: write and read the Newton and MuJoCo solver schemas
+3844	MERGED	raykholo	onshape: bind parts through rollback body ids
+3843	MERGED	raykholo	onshape: carry the plane or cylinder frame of a rollback face as its selection witness
+3842	MERGED	raykholo	cli: expect the Windows message for a directory input in the streams test
+3841	MERGED	raykholo	onshape: read sketch text from parameter rows and keep referenced baselines
+3840	MERGED	raykholo	onshape: number scope variables by the captured variable table
+3839	MERGED	raykholo	sldprt: bind variable fillet start vertices
+3838	MERGED	raykholo	alibre: type ruled two-section lofts and keep spring-curve pcurves
+3837	MERGED	raykholo	sldprt: bind localized sheet thickness and project flanges past sheet bookkeeping
+3836	MERGED	pcurve	perf(asm,f3d): stream stored states, parallelize operand binding, and extend F3Z fast rescope
+3835	MERGED	pcurve	solidedge: split chart and drawing test helpers into submodule
+3834	MERGED	pcurve	perf(ir,step,usd): hoist tolerant-edge index, parallel STEP approx lookup, backward symmetric chains, and parallel index/USD prep
+3833	MERGED	raykholo	f3d: follow complete feature intervals in body history checks
+3832	MERGED	raykholo	parasolid: fit rolling-ball blend caches on NURBS supports
+3831	MERGED	raykholo	sldprt: stop deep archive nesting without refusing the part
+3830	MERGED	pcurve	perf(f3d): omit decoded asm_delta_states transitions and prune unreferenced histories
+3829	MERGED	pcurve	perf(sldprt): overlap scan prefix, skip unused stored-state facts, tighten replay caps, and parallelize heavy native arenas
+3827	MERGED	raykholo	alibre: preserve component designs in assembly decodes
+3826	MERGED	raykholo	parasolid: read region types that follow a frame pointer
+3825	MERGED	raykholo	inventor: state midpoint relations whose header names no parameter
+3824	MERGED	pcurve	perf(asm,f3d): compact slab tokens, linear state deltas, zero-DOM rescope, and design_v11 memory cuts
+3823	MERGED	raykholo	step: decode application protocol definitions
+3822	MERGED	pcurve	perf(ir,f3d,step): batch symmetric extrudes, bitset reach, and parallel STEP export/formatting
+3820	MERGED	raykholo	alibre: state the primary inch display unit
+3819	MERGED	pcurve	perf(parasolid,sldprt): decouple state replay HoL, intern incidence, and upgrade transfer lanes
+3818	MERGED	raykholo	alibre: read DESIGN_PARAMETER_DATA and check it against the parameters
+3817	MERGED	pcurve	ci: release a commit whose CI passed instead of racing main
+3816	MERGED	pcurve	perf(core,ir,measure): stream delta validation, optimize pool, NURBS partials, and canal/wave measure
+3815	MERGED	raykholo	sldprt: read lights named only by their type token as tree items
+3814	MERGED	pcurve	f3d, asm: stream compact history states, bound topology caches, and parallelize merge and intent
+3813	MERGED	raykholo	inventor: read the UFRxDoc header of 2023 saves
+3812	MERGED	pcurve	f3d, inventor: bind sweep sketch profiles, counted rings, and block-instance profile wires
+3811	MERGED	pcurve	perf(parasolid,sldprt): scale emitted stream lanes and state replay
+3810	MERGED	pcurve	Resolve sketch regions bounded by ellipses and elliptical arcs
+3809	MERGED	zorbathut	f3d: decode MoveBody scopes
+3808	MERGED	zorbathut	f3d: read the BoxPrimitive scope forms that stay unresolved
+3807	MERGED	zorbathut	f3d: place CoilPrimitive scopes whose placement stays unread
+3806	MERGED	pcurve	f3d: resolve body-node tails, face seed groups, and unanimous body recipes
+3805	MERGED	zorbathut	f3d: tell a Shell that removes no face from one whose removed faces are unresolved
+3804	MERGED	raykholo	alibre: bound STEP_DATA strings and complex instances
+3803	MERGED	raykholo	f3d: keep mixed-direction sketch offsets as typed constraints
+3802	MERGED	pcurve	f3d: normalize localized scope frame lengths and add scope validation tests
+3801	MERGED	pcurve	parasolid, ir, measure: refine NURBS intersection charts and wrap periodic parameters
+3800	MERGED	pcurve	State and resolve the measure of a symmetric extrude span
+3799	MERGED	raykholo	alibre: state a solid body for extrusions, revolutions and sweeps
+3798	MERGED	raykholo	solidedge: require a pattern seed listed before its group
+3796	MERGED	pcurve	alibre, registry: fix check-rust-policy json serializer and single-codec feature gates
+3795	MERGED	pcurve	f3d: resolve counted coincident NURBS and trimmed region picks
+3793	MERGED	raykholo	alibre: read a sweep path along a 3D line sketch
+3792	MERGED	raykholo	alibre: state join and cut for later extrusions
+3791	CLOSED	raykholo	alibre: fix the policy check failure in the variable fillet test
+3790	MERGED	raykholo	alibre: document auxiliary streams and three open record classes
+3789	MERGED	pcurve	sldprt: decode framed spatial lines and legacy spatial point construction
+3788	MERGED	pcurve	sldprt: join legacy lines, arcs, and curve-list headers to extruded side faces
+3787	MERGED	pcurve	core, ir, step: restore pool idle exit, bound validation memory, and remove ahead barriers
+3786	MERGED	pcurve	step: state declared length units or assumed millimetre default
+3785	MERGED	pcurve	sldprt: populate blend edge source geometry and unavailable loss
+3784	CLOSED	raykholo	sldprt: bind loft sections through both component record forms
+3783	MERGED	raykholo	f3d: bind stale positive references in Extrude face recipes
+3782	MERGED	raykholo	solidedge: read older dimension layouts, named member lists and side value 6
+3781	MERGED	raykholo	f3d: bind pattern counts through explicit owner records
+3780	MERGED	raykholo	onshape: test the assembly mate work bound and diagnostic aggregation
+3779	CLOSED	raykholo	registry: compile scan helpers for an Alibre-only build
+3778	MERGED	raykholo	alibre: test corpus parts against their STEP twins
+3777	MERGED	raykholo	alibre: document arc endpoint constraint pairs
+3776	MERGED	raykholo	alibre: keep split-face selections unresolved and name the saves that settle them
+3775	MERGED	pcurve	core, ir, step: reuse worker pool, shard projection cache, and overlap export ahead work
+3774	MERGED	raykholo	alibre: keep assembly member GUIDs and mate logicals
+3773	MERGED	raykholo	alibre: drop the blind extrusion direction assumption
+3772	MERGED	raykholo	alibre: map revolution and loft cap roles
+3771	MERGED	pcurve	Make CADIR the semantic boundary for parametric conversion
+3769	MERGED	pcurve	f3d: break production dependency cycles into an acyclic layered DAG
+3768	MERGED	pcurve	sldprt: retain support-face sheets and keep sketch arcs CCW (#1117)
+3767	MERGED	pcurve	parasolid, sldprt, measure: refine boundary pcurves and report fit tolerances
+3766	MERGED	pcurve	fix(measure): restore input-order dispatch and exact eval work accounting
+3765	MERGED	raykholo	sldprt: state cut semantics for thin revolution cuts
+3764	MERGED	raykholo	inventor: state profile-normal extrude directions
+3763	MERGED	raykholo	solidedge: read segmented view curves, model references and shortened dimension prefixes
+3762	MERGED	pcurve	f3d: admit standard typed-owners Thread layout
+3761	MERGED	pcurve	f3d: resolve Shell removed-face picks and state the Shell kind
+3760	MERGED	pcurve	perf(asm): add dense decode tables, lazy Tarjan reachability, and pooled framing
+3759	MERGED	pcurve	inventor: resolve schema-43 corner names, plate side 1, partial plate profiles, and corner chamfers
+3758	MERGED	raykholo	sldprt: keep the resolved frame on offset datum planes
+3757	MERGED	pcurve	fix(sldprt): decode Parasolid mesh bodies and report unsupported mesh bodies
+3756	MERGED	pcurve	perf(parasolid,sldprt): split replay memo budgets and parallelize state/container stages
+3755	MERGED	pcurve	perf(ir,usd,step): speed up IR bounds/validate, USD chunked text, and parallel STEP export
+3754	MERGED	raykholo	sldprt: state spatial sketch construction when it is read
+3753	MERGED	raykholo	creo: record the missing saves for native section-sweep and unclassed features
+3749	MERGED	pcurve	f3d: decode legacy locals-first contained and owned component-path poses
+3748	MERGED	pcurve	perf(measure,step): speed up NURBS/canal kernels and ahead strict exhaustion
+3747	MERGED	pcurve	ir,f3d: preserve complete historical fillet selection evidence (#3624)
+3746	MERGED	raykholo	solidedge: order variable-radius stations by fraction
+3745	MERGED	pcurve	ci: retry release legs whose hosted runner received a shutdown signal
+3744	MERGED	pcurve	perf(f3d): specialize geometry-depth prereqs and parallelize history and state decoding
+3743	CLOSED	raykholo	f3d: require one active face for an Extrude start fallback
+3742	MERGED	raykholo	f3d: resolve counted regions before later sketch curves
+3741	MERGED	raykholo	f3d: ignore face metadata in body history tail comparisons
+3740	MERGED	pcurve	perf(ir,xt,sldprt): accelerate NURBS surface evaluation, analytic foot projection, and SolidWorks scans
+3739	MERGED	app/dependabot	build(deps): bump the cargo group across 1 directory with 11 updates
+3738	MERGED	pcurve	asm,f3d: recover cacheless procedural intcurve edges and admit revision defm_spl_sur
+3737	MERGED	pcurve	perf(iges): parallelize decode phases and drop parser arenas early
+3736	MERGED	pcurve	f3d: preserve anchor state of selection picks
+3735	MERGED	pcurve	parasolid, sldprt: restore single-scout state replay and tighten bounds
+3734	MERGED	pcurve	f3d: resolve native loft sections into neutral ordered operands (#3636)
+3733	MERGED	pcurve	iges: admit common-producer trimmed surfaces (144) and sew into solids
+3732	MERGED	pcurve	f3d: project GeometricRelationship scopes into v11 joints
+3731	MERGED	pcurve	step: restore serial emission order and trim export overhead
+3730	MERGED	pcurve	cli: polish edit, design reads, query, inspect, repro and the CLI-wide flags
+3729	MERGED	pcurve	parasolid, sldprt: bound state replay memory and parallelize pcurve projection
+3728	MERGED	pcurve	onshape: preserve captured selections, region boundaries and referenced variables
+3727	MERGED	pcurve	cadmpeg: enable step feature when onshape is enabled
+3726	MERGED	pcurve	f3d: resolve sheet-metal base and contour flange profiles
+3725	MERGED	pcurve	perf(measure): certified loop classification, batched NURBS eval, and lock-free debit
+3724	MERGED	pcurve	onshape: preserve assembly placement and per-studio history ownership
+3723	MERGED	pcurve	perf: shorten dump tail, resolved-state walks, FreeCAD restates, and USD meshing batches
+3721	MERGED	pcurve	design: preserve resolved sketch block placements
+3720	MERGED	pcurve	perf(f3d): index history binding with dense IDs, mark sets, container diffs, and diff-only fold
+3719	MERGED	pcurve	f3d: read the Thread class from the prefix and admit counted trailers
+3718	MERGED	pcurve	measure: make ahead-evaluation canal loop test split deterministically
+3717	MERGED	pcurve	step: parallelize per-region and per-face entity emission
+3716	MERGED	pcurve	f3d: read a control-1 Hole that keeps its HoleDepth as Through All
+3715	MERGED	pcurve	docs: rewrite documentation for clarity and structure
+3714	MERGED	raykholo	Use edge tolerances for STEP pcurve recovery
+3713	MERGED	raykholo	Add projection and planar offset evaluation primitives
+3712	MERGED	pcurve	f3d: join an unbound Component Insert to the reference that places its relation's carrier
+3711	MERGED	raykholo	f3d: retain typed OffsetFaces input selections
+3710	MERGED	pcurve	creo: decode positional 0x29 fillet_srf rows as rolling-ball NURBS surfaces
+3709	MERGED	raykholo	f3d: lower two-offset Fillet sets to neutral offsets
+3708	MERGED	raykholo	f3d: read a Through All Hole that stores extra face operands
+3707	MERGED	pcurve	perf(core,f3d): stop history planning at the work left and start heavy histories early
+3706	MERGED	raykholo	solidedge: state unread input targets on holes
+3705	MERGED	raykholo	sldprt: assert typed sheet-metal rule lengths
+3704	MERGED	pcurve	creo: decode positional 0x2a ruled_srf arc_z pairs as ruled surfaces
+3703	MERGED	pcurve	step: emit neutral PRODUCT ids by default
+3702	MERGED	raykholo	sldprt: report shell and carrier boundary deviations
+3701	MERGED	pcurve	f3d: select a body-recipe body by its design link whatever its face clauses reach
+3700	MERGED	raykholo	f3d: emit after-state evaluations for current Base Features
+3699	MERGED	pcurve	inventor: admit v25/v28 sheet-metal styles, V-axis attachment frames, and unique profile geometry fallback
+3698	MERGED	pcurve	inventor: read PmDc segments of major versions 26 and 27
+3697	MERGED	pcurve	perf(measure): sample low-degree NURBS isolines from a per-span power form
+3696	MERGED	pcurve	inventor: join blend input edges in version-17 selectors, ASM-named ACIS archives, and fitted intcurves
+3695	MERGED	pcurve	inventor: admit face-loop sections and cone sides in solid lofts
+3694	MERGED	raykholo	alibre: bind variable fillet chain start on extrusion side edges
+3693	MERGED	pcurve	f3d: resolve Extrude start and end face picks against the input state
+3691	MERGED	pcurve	inventor: resolve sketch-tool selected-face Split features
+3690	MERGED	pcurve	f3d: state resolved picks only in a stored anchored state
+3689	MERGED	pcurve	f3d: resolve Face wall and Loft section profiles to sketch regions
+3688	MERGED	pcurve	Add shared EvaluationResolver session for stored evaluation chains
+3687	MERGED	pcurve	perf: cut serial time in state reach, resolved-state checks and FreeCAD states
+3686	MERGED	pcurve	f3d: admit native frame forms behind check refusals; warn on unread operands
+3685	MERGED	pcurve	Rhino writer: assemblies, materials, face styles, and mesh attributes (#1597)
+3684	MERGED	pcurve	f3d: state projected, included and intersected sketch curves as derivations
+3683	MERGED	raykholo	sldprt: refine intersection charts on exact NURBS supports
+3682	MERGED	pcurve	creo: format feature definitions with rustfmt
+3681	MERGED	pcurve	f3d: bind physical material and appearance from RGBA-prefixed body-presentation owners
+3680	MERGED	pcurve	cli: add cadmpeg diff --design for ID-independent design comparisons
+3679	MERGED	pcurve	f3d: read timeline groups (A917FE80) as folders, not native features
+3678	MERGED	pcurve	perf(f3d): replace quadratic appearance, override and body-closure lookups with indexes
+3677	MERGED	pcurve	cli: add query item --where filtering and query group view
+3676	MERGED	pcurve	design IR: preserve sketch loops, boundary direction and loop-index regions
+3675	MERGED	pcurve	cli: add formats --json, dialects --json, and query schema --raw
+3674	MERGED	pcurve	sldprt: resolve Hole.start from placement sketch plane face or datum
+3672	MERGED	pcurve	solidcraft: verify cache-free edit reopen and promote to VerifiedHistory
+3671	MERGED	pcurve	cli: add cadmpeg inspect cmp-container for logical container diffs
+3670	MERGED	pcurve	cli: add cadmpeg inspect features for bounded native feature scans
+3669	MERGED	pcurve	f3d: measure converted ASM carriers and project off-range line ends
+3668	MERGED	pcurve	f3d: isolate per-record failures in phase-2 design-intent decoding
+3667	MERGED	pcurve	cli: add repro --shrink for bounded repro input reduction
+3666	MERGED	pcurve	sldprt: resolve mirror plane references and clarify mirror instance contract
+3665	MERGED	pcurve	cli: add measure --mesh diagnostics and surface diff tessellation reasons
+3664	MERGED	pcurve	ir: add a sheet-metal corner seam with its corner relief
+3663	MERGED	pcurve	Tessellate USD bodies with fewer samples and keep the writer's workers busy
+3662	MERGED	pcurve	f3d: propagate rigid-group member poses into Occurrence.transform
+3661	MERGED	pcurve	cli: add historical and configuration measurement to cadmpeg measure
+3660	MERGED	pcurve	sldprt: name blend side faces from hop tag classes and state the generator loss from the picks
+3659	MERGED	pcurve	solidcraft: charge evaluation.stale on geometry-only import and remove REPORT_STALE_CURRENT
+3658	MERGED	pcurve	ci: hold the release App token only across the bump push
+3657	MERGED	pcurve	cli: add cadmpeg query lowering view
+3656	MERGED	pcurve	ir: close CADIR v11 census scope and holder gaps (#1389)
+3655	MERGED	pcurve	cli: add semantic query views (params, features, history, assembly, dependents)
+3654	MERGED	pcurve	cli: fix feature gates in measure integration tests
+3652	MERGED	pcurve	cli: add EditSupport contract and cadmpeg edit command
+3651	MERGED	pcurve	cli: fix feature gates in measure/instances integration test
+3649	MERGED	pcurve	solidedge: solve stated-scale swept surfaces and charge specific swept losses
+3648	MERGED	pcurve	solidcraft: populate LoweringReport on synthesized writes
+3646	MERGED	pcurve	cadmpeg-ir: preserve hem length basis, symmetric through-all, and dual hole positions
+3644	MERGED	pcurve	measure: report every placed instance with --instances
+3643	MERGED	oursland	sldprt: read a cut of the outside of its profile
+3642	MERGED	TheApache142857	f3d: resolve Design body selectors in ascending order
+3641	MERGED	pcurve	onshape: retain decoded referenced Part Studio for Derived features
+3640	MERGED	TheApache142857	parasolid: leave a child list read as parts out of the unprojected BODY fields
+3639	MERGED	pcurve	sldprt: bind profile sketches through their sgSketch plane pointer (DI-73)
+3638	MERGED	pcurve	f3d: validate predecessor chain when aggregating state changes
+3637	MERGED	pcurve	nx: dispatch SKIN operations by parameter class
+3635	MERGED	pcurve	cli: qualify std::path::Path in step-gated query_native test
+3634	MERGED	pcurve	atomics: replace deprecated fetch_update calls with compare_exchange_weak loops
+3633	MERGED	pcurve	creo: fix positional torus/sphere origins, envelopes, and near-zero frame tokens
+3632	MERGED	pcurve	usd: snap full-turn periodic faces with seam edges to one turn
+3631	CLOSED	pcurve	core: start pool workers for copies that waiting workers owe an earlier call
+3630	MERGED	pcurve	cli: accept native CAD inputs in cadmpeg query
+3629	MERGED	pcurve	Count all pending offers when starting worker pool threads
+3628	MERGED	pcurve	ir: add format-agnostic LoweringReport to ExportReport
+3627	MERGED	pcurve	cli: add convert --dry-run and unified --report - rule
+3626	MERGED	pcurve	Index Fusion design records and run independent design work in parallel
+3625	MERGED	TheApache142857	f3d: assume that an UnStitch group holds every face of the body it consumes
+3620	MERGED	TheApache142857	docs: bind the value count of a JT chopper to the packets it frames
+3618	MERGED	ignacio-rocco	Inventor: read 2022 UFRxDoc headers, export padding, and placement header values
+3617	MERGED	pcurve	perf: lighter decode traces, digest-free FCStd converts, SAT geometry depth, concurrent annotation checks
+3616	MERGED	raykholo	sldprt: project sheet-metal templates as rule applications
+3614	MERGED	raykholo	creo: name the saves that separate datum parent inheritance from the sketch-plane selector
+3612	MERGED	pcurve	Reduce the work of geometry checks, FreeCAD validation and STEP export
+3609	MERGED	pcurve	Reduce the time and memory needed to read Fusion modeling histories
+3608	MERGED	pcurve	Speed up SolidWorks feature history and Parasolid boundary checks
+3606	MERGED	pcurve	Reduce work in large CAD dumps and leave workers free for nested decodes
+3604	MERGED	pcurve	f3d: initialize Reader.workers in suppressed_groups test
+3603	MERGED	pcurve	Reduce memory use and speed up FreeCAD documents with long feature histories
+3602	MERGED	pcurve	Skip unused Fusion history when exporting STEP and USD
+3601	CLOSED	pcurve	Reuse SolidWorks history calculations and check Parasolid boundaries in parallel
+3600	MERGED	pcurve	freecad: synthesize parametric PartDesign Pad and Pocket documents from CADIR v11
+3599	MERGED	pcurve	solidcraft: lower parametric sketch offsets, patterns, and unreferenced text
+3598	MERGED	pcurve	solidcraft: emit hidden occurrences, assembly markers, and component-scoped STEP fallback
+3597	MERGED	pcurve	Speed up opening Fusion designs with multiple component histories
+3596	MERGED	pcurve	Skip unrequested SolidWorks and FreeCAD history during USD export
+3595	MERGED	pcurve	Speed up checks and conversions for parts with curved faces
+3594	OPEN	PixelcrafterEXE	freecad: write the design history in schema-4 synthesis
+3593	MERGED	pcurve	Skip unnecessary work in CAD queries and geometry comparisons
+3592	MERGED	pcurve	ir: expose read-only design history and dependency queries
+3591	MERGED	TheApache142857	f3d: read a Form scope that no body record names as owning no cage
+3588	MERGED	TheApache142857	f3d: read the up axis at the AssetSettings record that the type table registers
+3587	MERGED	raykholo	sldprt: test extrusion bindings after a classless tree record
+3586	MERGED	pcurve	Speed up SolidWorks replay of Parasolid blends
+3585	MERGED	pcurve	Reduce memory use when decoding Fusion design history
+3584	MERGED	pcurve	solidcraft: lower stored base imports, parallel line distances, and face-offset datum planes
+3583	MERGED	pcurve	Speed up CADIR dumps and geometry checks with ordered parallel work
+3582	MERGED	pcurve	Skip unused native checks during conversion and report partial coverage
+3581	MERGED	raykholo	sldprt: report unclassified regions without native shell-role evidence
+3580	MERGED	TheApache142857	usd: write a sphere face that one loop around the axis bounds on its pole cap
+3579	MERGED	pcurve	step: fit extrusions exactly and fit edge curves ahead
+3578	MERGED	raykholo	alibre: name the unread sketch of a sweep
+3577	MERGED	raykholo	alibre: read counterbores and sketch distances, and name unmapped reads
+3576	MERGED	pcurve	solidcraft: fix whole-sketch profile holes, arc carrier snapping, and sketch distance/angle/tangent lowering
+3575	MERGED	pcurve	ir: state whole-arena write omissions by count
+3574	MERGED	raykholo	f3d: resolve history-only Base Feature body bindings
+3573	MERGED	raykholo	f3d: resolve Reverse Normal body picks
+3572	MERGED	raykholo	f3d: state sketch construction flags explicitly
+3571	MERGED	pcurve	freecad: store entries as their source DEFLATE streams and cut native records at geometry depth
+3567	MERGED	pcurve	measure: evaluate outer quadrature nodes of one piece ahead on idle threads
+3566	MERGED	pcurve	f3d: stop F3Z archive members before design intent at geometry depth, decode members in parallel
+3565	MERGED	pcurve	core: persistent worker pool, speculative fork transactions and weighted fan-outs
+3564	MERGED	pcurve	parasolid: attempt support-uv lanes and departures on worker threads in order
+3563	MERGED	pcurve	Evaluate NURBS surfaces and curves by separable binary64 contraction
+3562	MERGED	TheApache142857	rhino: write a torus face of two stated rings on its own band
+3561	MERGED	pcurve	Keep parametric compilation vision, architecture, and agent guardrails format-agnostic
+3560	MERGED	pcurve	solidcraft, f3d: unlock native sketch, symmetric extrude, expression, and canvas lowering
+3559	MERGED	oursland	sldprt: read the matrix frame of a face-and-point reference plane
+3558	MERGED	pcurve	perf: cubic Hermite pcurves, exact ear-clipping speedup, USDC without a text round trip, streamed reports
+3557	MERGED	TheApache142857	f3d: read the Rib and Web scope head without a property block
+3556	MERGED	pcurve	fcstd: build entries, parse payloads, and match stored states on worker threads
+3555	MERGED	pcurve	measure: reuse canal foot grids and try the nearest spine start first
+3554	MERGED	pcurve	Document the kernel-free parametric compilation architecture and roadmap
+3553	MERGED	rwoldberg	F3d unknown spline surfaces
+3552	MERGED	pcurve	Speed up checks and dumps of models with NURBS surfaces
+3551	MERGED	raykholo	Fit bounded projections of lines and conics onto curved surfaces
+3550	MERGED	TheApache142857	f3d: state the Fixed relation of a fixed point of a spatial sketch
+3549	MERGED	TheApache142857	usd: give a face with a seamless full-turn loop a domain of one turn
+3548	MERGED	TheApache142857	f3d: name the origin-plane parent of an offset work plane
+3547	MERGED	pcurve	Speed up face selections when reading Fusion designs
+3546	MERGED	pcurve	Shorten mesh exports by updating each edge once per flip
+3545	MERGED	TheApache142857	iges: state Type 212 General Notes as note presentations
+3544	MERGED	pcurve	Speed up SolidWorks part exports from CADIR without a sidecar
+3543	MERGED	pcurve	Speed up Fusion sketch selection on NURBS curves
+3542	MERGED	pcurve	Speed up geometry checks on spline surfaces
+3541	MERGED	pcurve	Speed up reading Parasolid models with many intersection curves
+3540	MERGED	pcurve	Speed up surface fitting and reduce peak memory for STEP exports
+3539	CLOSED	app/dependabot	build(deps): bump the cargo group across 1 directory with 10 updates
+3538	MERGED	pcurve	Reduce the wait for large Fusion design histories
+3537	MERGED	raykholo	step: admit procedural edges whose carrier the writer can emit
+3536	MERGED	pcurve	Shorten USD exports of large meshes
+3535	MERGED	pcurve	Speed up Fusion history decoding for face attribute edits
+3534	MERGED	pcurve	Point Fusion annotations to the B-rep entry that contains each record
+3533	MERGED	pcurve	Speed up Fusion validation by sharing feature history bindings
+3532	MERGED	oursland	sldprt: read Convert to Sheet Metal as a typed conversion
+3531	MERGED	pcurve	Shorten USD assembly exports by meshing bodies in write order
+3530	MERGED	pcurve	Speed up Fusion history decoding by reusing topology row positions
+3529	MERGED	pcurve	Speed up Fusion assembly conversion by narrowing extrusion profile searches
+3528	MERGED	pcurve	Open FreeCAD designs faster and use less memory when matching Body states
+3527	MERGED	TheApache142857	iges: state Type 404 drawings and Type 410 views as drawing records
+3526	MERGED	TheApache142857	iges: state and write the Form 15 name of a Type 510 face
+3525	MERGED	pcurve	Avoid repeated surface searches when opening SolidWorks parts
+3524	MERGED	pcurve	Shorten USD exports by reusing mesh edges during refinement
+3523	MERGED	pcurve	Skip unused loop integrals in orientation checks
+3522	MERGED	pcurve	Share the Fusion history budget across streams and state decoders
+3521	MERGED	TheApache142857	f3d: state a zero Rib and Web draft angle and root fillet radius as the off wall finish
+3520	MERGED	pcurve	Open SolidWorks parts faster by reusing rounded edge geometry
+3519	MERGED	TheApache142857	usd: write a torus face between two circles about the axis on the band its loops bound
+3518	MERGED	pcurve	Open SolidWorks parts with long feature histories faster
+3517	MERGED	pcurve	Keep parallel Fusion model streams within the decode budget
+3516	MERGED	oursland	sldprt: read the marker pair on a turned Right frame as Right coordinates
+3515	MERGED	TheApache142857	iges: state the Level Function description of a layer
+3514	MERGED	raykholo	creo: carry stored carrier geometry on blend and shell picks
+3513	MERGED	oursland	sldprt: resolve the picks of the first feature after a state that is not stateless
+3512	MERGED	TheApache142857	f3d: state the Sweep and Loft body form and the Loft closed setting from their stored flags
+3511	MERGED	pcurve	ir, solidcraft: preserve live SplitFace, datum plane, PatternMethod, and per-body lineage
+3510	MERGED	oursland	sldprt: a marker relation names only entities of its own sketch
+3509	MERGED	TheApache142857	ironcad: state the OLE document properties as source attributes
+3508	MERGED	raykholo	f3d: validate Assemble links by registered layout and read short connector grammars
+3507	MERGED	raykholo	f3d: skip unknown manifest reference string properties
+3506	MERGED	raykholo	f3d: retain recognised up axes when settings pairs differ
+3505	MERGED	oursland	parasolid: place the seams of cylinder faces that share a ring vertex on one line
+3504	MERGED	oursland	sldprt: state no component mirror at geometry depth
+3503	MERGED	oursland	sldprt: keep no annotation of a sketch that the decode does not state
+3502	MERGED	raykholo	sldprt: state imported LocalBodies geometry
+3501	CLOSED	raykholo	creo: name the profile sketch of section sweeps
+3500	MERGED	raykholo	creo: resolve extrude profile sketch curves in later Creo releases
+3499	MERGED	raykholo	step: report construction-only carriers that are not written at Info
+3498	MERGED	TheApache142857	tessellate: invert a point on a rigidly placed analytic carrier through its placement
+3497	MERGED	raykholo	f3d: resolve ACT component roles after product projection
+3494	MERGED	raykholo	creo: place class-923 datum planes from their nonvisible plane prototype
+3493	MERGED	pcurve	Speed up area and orientation checks on ruled spline faces
+3492	MERGED	pcurve	f3d: decode the model B-rep streams of one document on several threads
+3491	MERGED	pcurve	f3d: decode the ASM history streams of one document on several threads
+3490	MERGED	TheApache142857	ironcad: state the scene preview bitmap as a document asset
+3488	MERGED	app/dependabot	build(deps): bump taiki-e/install-action from 2.90.12 to 2.90.17 in the github-actions group
+3487	MERGED	oursland	sldprt: state the scale flag word by its body count
+3486	MERGED	TheApache142857	rhino: write cone sectors to the apex with a singular apex trim
+3485	MERGED	oursland	parasolid, measure: restate blend lanes after a rail reorder, and run rolling-ball caches along the spine parameter
+3484	MERGED	pcurve	Speed up opening SolidWorks parts
+3483	MERGED	TheApache142857	f3d: state the point parameters of a perpendicular-at-point work axis
+3482	CLOSED	app/dependabot	build(deps): bump the cargo group across 1 directory with 9 updates
+3481	MERGED	TheApache142857	f3d: state the direction of a two-plane work axis
+3480	CLOSED	app/dependabot	build(deps): bump the cargo group across 1 directory with 8 updates
+3479	MERGED	pcurve	measure: settle pcurve junctions at the vertices' feet
+3478	MERGED	TheApache142857	f3d: state the path and distance of a work plane along a path
+3477	MERGED	pcurve	Reduce measurement work-accounting overhead
+3475	MERGED	pcurve	measure: carry the inversion's remaining step through area errors
+3474	MERGED	pcurve	Avoid repeated knot-span searches on isolines
+3473	MERGED	raykholo	sldprt: name why each sketch handle stays unrecovered
+3472	MERGED	TheApache142857	f3d: state the inputs of an angle work plane with recipe-selection inputs
+3471	MERGED	raykholo	sldprt: resolve sketch generators for blend edges
+3470	MERGED	pcurve	Skip unused document digests during checks
+3469	MERGED	TheApache142857	rhino: write band faces on cylinders and cones with a seam edge
+3468	MERGED	pcurve	fuzz: record the 0.7.4 workspace version in the fuzz lockfile
+3467	MERGED	raykholo	sldprt: read circular pattern axes and angular spacing
+3466	MERGED	raykholo	sldprt: skip plane frame candidates whose origin holds text
+3465	MERGED	TheApache142857	f3d: read a one-operand offset annotation frame as the single-source offset
+3464	MERGED	pcurve	Make geometry checks spend less time evaluating splines
+3463	MERGED	pcurve	Reduce the cost of writing STEP instance records
+3462	MERGED	raykholo	sldprt: bound a blend's hidden sweep support by the blend boundary
+3461	MERGED	raykholo	sldprt: order a feature after every feature it picks
+3460	MERGED	pcurve	Reduce memory and time for STEP instance interning
+3459	MERGED	pcurve	measure: state the boundary inversion's parameter uncertainty on range rows
+3458	MERGED	duydl	catia: recover bounded spline and rolling face trims
+3457	MERGED	pcurve	f3d: build a face recipe index only for an operand it can resolve
+3456	MERGED	pcurve	Stop checking settled NURBS grid coordinates
+3455	CLOSED	pcurve	f3d: read stored states from the history that binding decoded
+3454	MERGED	raykholo	inventor: type a Loft's ordered sections and parameter bindings
+3453	MERGED	raykholo	f3d: accept sketch objects as Canvas supports
+3452	MERGED	raykholo	inventor: type selected-face Split across segment versions
+3451	MERGED	raykholo	inventor: type plate, contour flange and bend operands
+3450	MERGED	raykholo	f3d: bind a compact exterior Extrude profile loop to the atomic regions inside it
+3449	MERGED	raykholo	sldprt: give a uniquely enclosed sketch to the feature that consumes it
+3448	MERGED	pcurve	solidcraft, diff, tessellate: standalone parametric SolidCraft/87 writer and surface-distance geometry diff
+3447	MERGED	raykholo	f3d: bind constant-radius Fillet members from output-state blends
+3446	MERGED	raykholo	creo: read the sheet-metal flange wall
+3445	OPEN	raykholo	creo: place native extrude profiles
+3444	MERGED	pcurve	Skip unused normals in procedural surface fallbacks
+3443	MERGED	raykholo	f3d: read an unnamed foreign-context component reference as no local binding
+3442	MERGED	raykholo	creo: read the sheet-metal wall
+3441	MERGED	raykholo	alibre: decode loft coedge pcurves
+3440	MERGED	raykholo	alibre: decode 3D sketches
+3439	MERGED	pcurve	measure: skip unused positions in area integration
+3438	CLOSED	pcurve	Reuse NURBS local evaluation for fallback normals
+3437	OPEN	raykholo	creo: resolve unresolved extrude profiles
+3436	MERGED	raykholo	sldprt: reconcile more class maps and state circular pattern seeds and axis
+3435	MERGED	raykholo	f3d: infer the placement face of a direct Hole start recipe
+3434	MERGED	raykholo	f3d: resolve Extrude termination face members like start members
+3433	MERGED	pcurve	Stop pcurve distance searches after a tolerance witness
+3432	MERGED	raykholo	f3d: resolve a Sweep path from a single named wire edge
+3431	MERGED	raykholo	f3d: end a threaded Hole's history tail at its Thread result state
+3430	MERGED	pcurve	Shorten exports by tracking edge changes in place
+3429	MERGED	raykholo	f3d: read to-object Revolve references and infer offset work-plane parents
+3428	MERGED	pcurve	Shorten USD exports by resolving surfaces once
+3427	MERGED	TheApache142857	f3d: read the version-16 JointOrigin carrier with one to four inputs by its input count
+3426	MERGED	pcurve	Speed up checks for unresolved chain selections
+3425	CLOSED	pcurve	sldprt: stop the nearest-point search on a blend curve at its rounding floor
+3424	MERGED	TheApache142857	f3d: read the marked flag run of a Thread companion tail
+3423	MERGED	pcurve	cadmpeg: allocate with jemalloc on x86-64 Linux
+3422	MERGED	TheApache142857	usd: write the apex loop of a cone or the pole loop of a sphere as a vertex loop
+3421	CLOSED	pcurve	cadmpeg: allocate with mimalloc
+3420	MERGED	pcurve	measure: solve a ball centre with the turn of its section plane
+3419	MERGED	TheApache142857	measure: integrate a non-contractible loop on a NURBS chart
+3418	MERGED	pcurve	sldprt: build inverse-query cache keys only where a cache is held
+3417	MERGED	TheApache142857	f3d: state the face input of a work axis perpendicular to a face at a point
+3416	MERGED	pcurve	measure: bound canal parameter extremes at the inversion resolution
+3415	MERGED	pcurve	measure: follow the foot point of an off-surface edge on a canal
+3414	MERGED	pcurve	measure: refine canal inversions past the rounding of the distance
+3413	CLOSED	pcurve	f3d: decode the changed free-edge walks within their history step
+3412	CLOSED	pcurve	f3d: decode an unwalked subtype reference within its history step
+3411	MERGED	TheApache142857	f3d: read the conic construction flag without shadowing the elliptical binding
+3410	MERGED	raykholo	f3d: validate annotation frames before later scope envelopes
+3409	MERGED	pcurve	usd: bound an edge's distance by a golden-section search
+3408	MERGED	TheApache142857	rhino: write NURBS edges on cone faces without pcurves as exact patch pcurves
+3407	MERGED	TheApache142857	f3d: test each placement guard of a typed three-point work-plane construction
+3406	MERGED	raykholo	inventor: type Shell direction and face thickness, and Thicken controls and join
+3405	MERGED	pcurve	usd: compute each body's display tessellation limits once
+3404	MERGED	TheApache142857	f3d: read the fixed state of a sketch point from its flag lane 3
+3403	MERGED	pcurve	usd: trace guide pcurves on surfaces of revolution at display accuracy
+3402	MERGED	TheApache142857	nx: state the full turn of a null-vertex circle or ellipse edge as its range
+3401	MERGED	xXCrusaderXx	f3d: take a polygon's center as the member whose removal closes the ring
+3400	MERGED	TheApache142857	f3d: admit the profile and body groups of a Rib or Web scope
+3399	MERGED	pcurve	eval: sum a separable lane of a polynomial grid by its factors
+3398	MERGED	TheApache142857	inventor: state a metric thread hole note's designation size as its diameter
+3397	MERGED	pcurve	measure: differentiate canal sections exactly
+3396	MERGED	alphan3231	test(cli): document atomic rename of a hard-linked output
+3395	MERGED	pcurve	eval: offset a point by its terms in one plain pass
+3393	MERGED	pcurve	eval: hash evaluation path identities with the identity hasher
+3392	MERGED	pcurve	eval: evaluate a surface's first partials without its second
+3391	MERGED	raykholo	core: run a schedule of fewer than two workers without reading the clock
+3390	MERGED	TheApache142857	step: give a datum feature with no item of its own the items of its datum
+3389	MERGED	pcurve	usd: give unique sibling names without probing used suffixes again
+3388	MERGED	raykholo	onshape: resolve sweep paths across sketches and retain loft sections
+3387	MERGED	pcurve	usd: mesh a body's fallback faces in its look-ahead batch
+3386	MERGED	pcurve	measure: stop measuring an item on a fork once the cut passes it
+3385	MERGED	pcurve	measure: solve no canal rates for a rejected inversion step
+3384	MERGED	raykholo	alibre: decode chamfers and state the output of the first solid feature
+3383	MERGED	TheApache142857	usd: write a placed pcurve as its basis under the affine map
+3382	MERGED	TheApache142857	f3d: start a Hole on the construction plane that its plane-point carrier names
+3381	MERGED	TheApache142857	usd: name the oriented edge with no trim curve when a pole edge is refused
+3380	MERGED	pcurve	usd: project a pcurve from a guide a period outside its surface domain
+3379	MERGED	pcurve	usd: evaluate B-rep curves without copying them
+3378	MERGED	TheApache142857	tessellate: sample a closed edge on one point at its vertex as that vertex
