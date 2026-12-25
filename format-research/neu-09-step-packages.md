@@ -33,6 +33,6 @@ The practice asks importers to accept ZIP and gzip. The XML case is a smaller ga
 
 - Tests with small self-written packages for each row of the table, including two Part 21 members, an encrypted member, a member path with `..`, and a truncated gzip stream.
 - The decode of a package equals the decode of its member, except for the container notes.
-- `docs/formats/step.md` §2 states the admission order and replaces the present CADIR decision on the container.
+- `docs/formats/step.md` §1 states the admission order and replaces the present CADIR decision on the container.
 
 **Sources.** [CAx-IF Recommended Practices, STEP File Compression 1.3](https://www.mbx-if.org/home/wp-content/uploads/2024/05/rec_prac_file_compression_v13.pdf), sections 3.1 to 3.4. [Domain Model schema of AP242 Edition 4](https://standards.iso.org/iso/ts/10303/-4442/ed-5/tech/xml-schema/domain_model/DomainModel.xsd).

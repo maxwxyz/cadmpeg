@@ -1,6 +1,6 @@
 step: do not decode composite plies as parts
 
-**Problem.** AP242 states each ply of a composite as a `PRODUCT` in the category `ply`, and the layup as a chain of `NEXT_ASSEMBLY_USAGE_OCCURRENCE` from a `PLY_LAMINATE_TABLE` over `PLY_LAMINATE_SEQUENCE_DEFINITION` to the ply. Tables and sequences are subtypes of `PRODUCT_DEFINITION`. The list in `crates/cadmpeg-codec-step/src/reader/product.rs:43` does not hold them.
+**Problem.** AP242 states each ply of a composite as a `PRODUCT` in the category `ply`, and the layup as a chain of `NEXT_ASSEMBLY_USAGE_OCCURRENCE` from a `PLY_LAMINATE_TABLE` over `PLY_LAMINATE_SEQUENCE_DEFINITION` to the ply. Tables and sequences are subtypes of `PRODUCT_DEFINITION`. The list in `crates/cadmpeg-codec-step/src/reader/product.rs:42` does not hold them.
 
 For a self-written part with two plies the decode at `5280e400` gives:
 

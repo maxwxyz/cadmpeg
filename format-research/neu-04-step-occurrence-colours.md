@@ -10,8 +10,8 @@ step: a colour on one occurrence also removes the colour of the part
 
 `#213` is the solid and `#2104` is the `CONTEXT_DEPENDENT_SHAPE_REPRESENTATION` of one occurrence. At `5280e400`:
 
-- `#2715` gives up with `record.undecoded`. `docs/formats/step.md` §8 records that decision: the decoder has no requested presentation context.
-- `#2707` is lost as well. `reader/presentation.rs:315-320` collects each overridden style before it is known whether the overriding style transfers, and `:328-331` claims it as typed and skips it. The part has no colour in CADIR. Without `#2715` the same file decodes with the colour of the part.
+- `#2715` gives up with `record.undecoded`. `docs/formats/step.md` §8, "Styles, colors, and visibility", records that decision: the decoder has no requested presentation context.
+- `#2707` is lost as well. `reader/presentation.rs:312-317` collects each overridden style before it is known whether the overriding style transfers, and `:324-327` claims it as typed and skips it. The part has no colour in CADIR. Without `#2715` the same file decodes with the colour of the part.
 
 **Required result.**
 
